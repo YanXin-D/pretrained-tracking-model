@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "session_id": "20261111T085133Z-d96aa8-xmem-05795694",
+  "model": "xmem",
+  "physical_gpu": "1",
+  "samples": [
+    {
+      "sample": "2_lesion1",
+      "status": "complete",
+      "tracking_s": 0.8956895172595978
+    }
+  ],
+  "model_load_s": 2.133054994046688,
+  "gpu": "NVIDIA L40S",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "checkpoint_sha256": "27776291d2f0639b4e6b372a67651579b51180aa4d8f8f89bbff2dcc09ebf6f9",
+  "session_wall_s": 4.509724568575621
+}

@@ -1,0 +1,34 @@
+VERIFIED 2_lesion1: four models + synchronized comparison
+VERIFIED 3_lesion1: four models + synchronized comparison
+VERIFIED 4_lesion1: four models + synchronized comparison
+VERIFIED 6_lesion1: four models + synchronized comparison
+VERIFIED 6_lesion2: four models + synchronized comparison
+VERIFIED 7_lesion1: four models + synchronized comparison
+VERIFIED 7_lesion2: four models + synchronized comparison
+VERIFIED 8_lesion1: four models + synchronized comparison
+VERIFIED 8_lesion2: four models + synchronized comparison
+VERIFIED 9_lesion1: four models + synchronized comparison
+VERIFIED 10_lesion1: four models + synchronized comparison
+VERIFIED 11_lesion1: four models + synchronized comparison
+VERIFIED 12_lesion1: four models + synchronized comparison
+VERIFIED 12_lesion2: four models + synchronized comparison
+VERIFIED 12_lesion3: four models + synchronized comparison
+VERIFIED 12_lesion4: four models + synchronized comparison
+VERIFIED 19_lesion1: four models + synchronized comparison
+VERIFIED 26_lesion1: four models + synchronized comparison
+VERIFIED 30_lesion1: four models + synchronized comparison
+VERIFIED 33_lesion1: four models + synchronized comparison
+VERIFIED 34_lesion1: four models + synchronized comparison
+VERIFIED 34_lesion2: four models + synchronized comparison
+VERIFIED 36_lesion1: four models + synchronized comparison
+VERIFIED 37_lesion2: four models + synchronized comparison
+{
+  "status": "passed",
+  "samples": 24,
+  "model_results": 96,
+  "prediction_mask_pngs": 2012,
+  "overlay_jpgs": 2012,
+  "single_model_videos": 96,
+  "comparison_videos": 24,
+  "scope": "Artifact integrity, timeline, dimensions, first-mask provenance and timing; no accuracy metrics"
+}

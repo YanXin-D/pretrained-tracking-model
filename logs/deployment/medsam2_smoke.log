@@ -1,0 +1,23 @@
+frame loading (JPEG):   0%|          | 0/3 [00:00<?, ?it/s]frame loading (JPEG): 100%|██████████| 3/3 [00:00<00:00, 137.17it/s]
+propagate in video:   0%|          | 0/3 [00:00<?, ?it/s]propagate in video: 100%|██████████| 3/3 [00:00<00:00, 61.21it/s]
+{
+  "status": "passed",
+  "test": "synthetic installation smoke; not ultrasound validation",
+  "torch": "2.5.1+cu124",
+  "numpy": "2.1.3",
+  "cuda": "12.4",
+  "gpu": "NVIDIA L40S",
+  "sam2_import": "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/medsam2/sam2/__init__.py",
+  "cuda_extension": "passed",
+  "initialization": "frame 0 mask only",
+  "frames": [
+    0,
+    1,
+    2
+  ],
+  "output_shape": [
+    255,
+    341
+  ],
+  "apply_postprocessing": false
+}

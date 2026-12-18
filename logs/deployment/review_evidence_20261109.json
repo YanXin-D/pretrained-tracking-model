@@ -1,0 +1,86 @@
+{
+  "reviewed_at": "2026-11-09T19:00:42.503005+08:00",
+  "scope": "Stage 2 deployment review; no GPU inference repeated",
+  "models": {
+    "sam2": {
+      "python": "3.10.12",
+      "locked_packages_checked": 38,
+      "dependency_mismatches": [],
+      "pip_check_exit": 0,
+      "pip_check_output": "No broken requirements found.",
+      "checkpoint_sha256": "2647878d5dfa5098f2f8649825738a9345572bae2d4350a2468587ece47dd318",
+      "checkpoint_matches_deployment_record": true,
+      "lock_matches_deployment_record": true,
+      "commit_matches_record": true,
+      "detached_HEAD": true,
+      "working_tree_changes": "",
+      "existing_smoke_status": "passed",
+      "existing_smoke_frames": [
+        0,
+        1,
+        2
+      ]
+    },
+    "cutie": {
+      "python": "3.10.12",
+      "locked_packages_checked": 121,
+      "dependency_mismatches": [],
+      "pip_check_exit": 0,
+      "pip_check_output": "No broken requirements found.",
+      "checkpoint_sha256": "9c05402ee36d3a356fb72715d263ba7e1ea06ad3bada48c1306491792da43023",
+      "checkpoint_matches_deployment_record": true,
+      "lock_matches_deployment_record": true,
+      "commit_matches_record": true,
+      "detached_HEAD": true,
+      "working_tree_changes": "",
+      "existing_smoke_status": "passed",
+      "existing_smoke_frames": [
+        0,
+        1,
+        2
+      ]
+    },
+    "medsam2": {
+      "python": "3.12.13",
+      "locked_packages_checked": 39,
+      "dependency_mismatches": [],
+      "pip_check_exit": 0,
+      "pip_check_output": "No broken requirements found.",
+      "checkpoint_sha256": "c92743b99f00d078bf32a3afcc38aaa9faf1c1692dffe3eaa7a90938c1991060",
+      "checkpoint_matches_deployment_record": true,
+      "lock_matches_deployment_record": true,
+      "commit_matches_record": true,
+      "detached_HEAD": true,
+      "working_tree_changes": "M sam2/_C.so",
+      "existing_smoke_status": "passed",
+      "existing_smoke_frames": [
+        0,
+        1,
+        2
+      ]
+    },
+    "xmem": {
+      "python": "3.10.12",
+      "locked_packages_checked": 55,
+      "dependency_mismatches": [],
+      "pip_check_exit": 0,
+      "pip_check_output": "No broken requirements found.",
+      "checkpoint_sha256": "27776291d2f0639b4e6b372a67651579b51180aa4d8f8f89bbff2dcc09ebf6f9",
+      "checkpoint_matches_deployment_record": true,
+      "lock_matches_deployment_record": true,
+      "commit_matches_record": true,
+      "detached_HEAD": true,
+      "working_tree_changes": "",
+      "existing_smoke_status": "passed",
+      "existing_smoke_frames": [
+        0,
+        1,
+        2
+      ]
+    }
+  },
+  "input_video_count": 0,
+  "first_mask_count": 0,
+  "base_package_versions_match_before": true,
+  "base_python_matches_before": true
+}

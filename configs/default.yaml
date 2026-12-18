@@ -1,0 +1,28 @@
+project_name: baseline-test-lesion
+completed_stage: 6
+paths:
+  videos: data/videos
+  annotations: data/annotations
+  outputs: outputs
+  deployment_logs: logs/deployment
+runtime:
+  execution: sequential_subprocess
+  gpu_index: 1
+  check_gpu_before_run: true
+  viewer_python: .envs/viewer/bin/python
+input:
+  annotation_frame: 0
+  mask_filename: 00000.png
+  background_value: 0
+  foreground_value: 255
+output:
+  preserve_original_resolution: true
+  preserve_original_frame_rate: true
+  mask_values:
+  - 0
+  - 255
+inference:
+  completed_samples: 24
+  completed_model_results: 96
+  timing_enabled: true
+  manual_quality_review_required: true

@@ -1,0 +1,134 @@
+{
+  "status": "complete",
+  "session_id": "20261111T085817Z-ecd840-cutie-ec2b6dbc",
+  "model": "cutie",
+  "physical_gpu": "1",
+  "samples": [
+    {
+      "sample": "2_lesion1",
+      "status": "complete",
+      "tracking_s": 1.101865654811263
+    },
+    {
+      "sample": "3_lesion1",
+      "status": "complete",
+      "tracking_s": 0.3689246326684952
+    },
+    {
+      "sample": "4_lesion1",
+      "status": "complete",
+      "tracking_s": 0.4074901267886162
+    },
+    {
+      "sample": "6_lesion1",
+      "status": "complete",
+      "tracking_s": 0.4518874119967222
+    },
+    {
+      "sample": "6_lesion2",
+      "status": "complete",
+      "tracking_s": 0.45318890176713467
+    },
+    {
+      "sample": "7_lesion1",
+      "status": "complete",
+      "tracking_s": 0.41627027839422226
+    },
+    {
+      "sample": "7_lesion2",
+      "status": "complete",
+      "tracking_s": 0.41772475838661194
+    },
+    {
+      "sample": "8_lesion1",
+      "status": "complete",
+      "tracking_s": 0.8078845478594303
+    },
+    {
+      "sample": "8_lesion2",
+      "status": "complete",
+      "tracking_s": 0.80462496727705
+    },
+    {
+      "sample": "9_lesion1",
+      "status": "complete",
+      "tracking_s": 0.3686903025954962
+    },
+    {
+      "sample": "10_lesion1",
+      "status": "complete",
+      "tracking_s": 0.15219499170780182
+    },
+    {
+      "sample": "11_lesion1",
+      "status": "complete",
+      "tracking_s": 0.24465347826480865
+    },
+    {
+      "sample": "12_lesion1",
+      "status": "complete",
+      "tracking_s": 0.13538559898734093
+    },
+    {
+      "sample": "12_lesion2",
+      "status": "complete",
+      "tracking_s": 0.13516460731625557
+    },
+    {
+      "sample": "12_lesion3",
+      "status": "complete",
+      "tracking_s": 0.13364768400788307
+    },
+    {
+      "sample": "12_lesion4",
+      "status": "complete",
+      "tracking_s": 0.13454142212867737
+    },
+    {
+      "sample": "19_lesion1",
+      "status": "complete",
+      "tracking_s": 0.18857138603925705
+    },
+    {
+      "sample": "26_lesion1",
+      "status": "complete",
+      "tracking_s": 0.447345569729805
+    },
+    {
+      "sample": "30_lesion1",
+      "status": "complete",
+      "tracking_s": 0.5617023482918739
+    },
+    {
+      "sample": "33_lesion1",
+      "status": "complete",
+      "tracking_s": 0.347001351416111
+    },
+    {
+      "sample": "34_lesion1",
+      "status": "complete",
+      "tracking_s": 0.3453700877726078
+    },
+    {
+      "sample": "34_lesion2",
+      "status": "complete",
+      "tracking_s": 0.34432629868388176
+    },
+    {
+      "sample": "36_lesion1",
+      "status": "complete",
+      "tracking_s": 0.40141838416457176
+    },
+    {
+      "sample": "37_lesion2",
+      "status": "complete",
+      "tracking_s": 0.4005613215267658
+    }
+  ],
+  "model_load_s": 2.6096679158508778,
+  "gpu": "NVIDIA L40S",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "checkpoint_sha256": "9c05402ee36d3a356fb72715d263ba7e1ea06ad3bada48c1306491792da43023",
+  "session_wall_s": 37.10171704925597
+}

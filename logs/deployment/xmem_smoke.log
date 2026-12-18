@@ -1,0 +1,27 @@
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/xmem/model/network.py:145: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model_weights = torch.load(model_path, map_location=map_location)
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/scripts/smoke_xmem.py:45: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = torch.tensor(mapped_mask, device="cuda")
+Hyperparameters read from the model weights: C^k=64, C^v=512, C^h=64
+Single object mode: False
+{
+  "status": "passed",
+  "test": "synthetic installation smoke; not ultrasound validation",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA L40S",
+  "source": "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/xmem/model/network.py",
+  "initialization": "frame 0 mask only",
+  "api": "InferenceCore.set_all_labels + step",
+  "frames": [
+    0,
+    1,
+    2
+  ],
+  "output_shape": [
+    255,
+    341
+  ],
+  "reader_short_side_for_smoke": 128,
+  "pretrained_parameters_complete": true
+}

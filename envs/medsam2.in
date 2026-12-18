@@ -1,0 +1,21 @@
+# Official MedSAM2 runtime dependencies plus inference/build pins; no dev/GUI extras.
+torch>=2.5.1
+torchvision>=0.20.1
+numpy>=2.0.1
+tqdm>=4.66.5
+hydra-core>=1.3.2
+iopath>=0.1.10
+pillow>=10.4.0
+SimpleITK>=2.4.0
+torch==2.5.1+cu124
+torchvision==0.20.1+cu124
+numpy==2.1.3
+pillow==10.4.0
+opencv-python==4.10.0.84
+SimpleITK==2.4.0
+hydra-core==1.3.2
+setuptools==75.6.0
+wheel==0.45.1
+ninja==1.11.1.3
+packaging==24.2
+pip==24.3.1

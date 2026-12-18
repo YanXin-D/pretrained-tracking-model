@@ -1,0 +1,103 @@
+COMPARISON 2_lesion1: 18 synchronized frames
+COMPARISON 3_lesion1: 21 synchronized frames
+COMPARISON 4_lesion1: 23 synchronized frames
+COMPARISON 6_lesion1: 26 synchronized frames
+COMPARISON 6_lesion2: 26 synchronized frames
+COMPARISON 7_lesion1: 24 synchronized frames
+COMPARISON 7_lesion2: 24 synchronized frames
+COMPARISON 8_lesion1: 45 synchronized frames
+COMPARISON 8_lesion2: 45 synchronized frames
+COMPARISON 9_lesion1: 21 synchronized frames
+COMPARISON 10_lesion1: 9 synchronized frames
+COMPARISON 11_lesion1: 14 synchronized frames
+COMPARISON 12_lesion1: 8 synchronized frames
+COMPARISON 12_lesion2: 8 synchronized frames
+COMPARISON 12_lesion3: 8 synchronized frames
+COMPARISON 12_lesion4: 8 synchronized frames
+COMPARISON 19_lesion1: 11 synchronized frames
+COMPARISON 26_lesion1: 26 synchronized frames
+COMPARISON 30_lesion1: 32 synchronized frames
+COMPARISON 33_lesion1: 20 synchronized frames
+COMPARISON 34_lesion1: 20 synchronized frames
+COMPARISON 34_lesion2: 20 synchronized frames
+COMPARISON 36_lesion1: 23 synchronized frames
+COMPARISON 37_lesion2: 23 synchronized frames
+{
+  "sam2": {
+    "samples": 24,
+    "frames": 503,
+    "tracking_total_s": 29.440716195851564,
+    "initialization_total_s": 14.413588047027588,
+    "propagation_total_s": 15.027128148823977,
+    "tracking_mean_s": 1.226696508160482,
+    "tracking_median_s": 1.2780652437359095,
+    "model_load_total_s": 2.5237848479300737,
+    "model_sessions": {
+      "20261111T085817Z-ecd840-sam2-22f22346": 2.5237848479300737
+    },
+    "output_save_and_export_total_s": 24.373818205669522,
+    "empty_prediction_samples": [
+      "4_lesion1"
+    ]
+  },
+  "cutie": {
+    "samples": 24,
+    "frames": 503,
+    "tracking_total_s": 9.570436112582684,
+    "initialization_total_s": 0.941910644993186,
+    "propagation_total_s": 8.628525467589498,
+    "tracking_mean_s": 0.39876817135761183,
+    "tracking_median_s": 0.3847429770976305,
+    "model_load_total_s": 2.6096679158508778,
+    "model_sessions": {
+      "20261111T085817Z-ecd840-cutie-ec2b6dbc": 2.6096679158508778
+    },
+    "output_save_and_export_total_s": 24.17010330595076,
+    "empty_prediction_samples": [
+      "4_lesion1",
+      "7_lesion2",
+      "8_lesion1",
+      "8_lesion2",
+      "30_lesion1"
+    ]
+  },
+  "medsam2": {
+    "samples": 24,
+    "frames": 503,
+    "tracking_total_s": 12.366943510249257,
+    "initialization_total_s": 5.969493983313441,
+    "propagation_total_s": 6.397449526935816,
+    "tracking_mean_s": 0.5152893129270524,
+    "tracking_median_s": 0.5160193061456084,
+    "model_load_total_s": 0.5680152848362923,
+    "model_sessions": {
+      "20261111T085817Z-ecd840-medsam2-c75c6552": 0.5680152848362923
+    },
+    "output_save_and_export_total_s": 24.292467502877116,
+    "empty_prediction_samples": [
+      "10_lesion1",
+      "30_lesion1"
+    ]
+  },
+  "xmem": {
+    "samples": 24,
+    "frames": 503,
+    "tracking_total_s": 8.291536550968885,
+    "initialization_total_s": 1.6317085269838572,
+    "propagation_total_s": 6.659828023985028,
+    "tracking_mean_s": 0.34548068962370354,
+    "tracking_median_s": 0.31656708754599094,
+    "model_load_total_s": 4.222684521228075,
+    "model_sessions": {
+      "20261111T085133Z-d96aa8-xmem-05795694": 2.133054994046688,
+      "20261111T085817Z-ecd840-xmem-fed0360c": 2.089629527181387
+    },
+    "output_save_and_export_total_s": 24.25236253812909,
+    "empty_prediction_samples": [
+      "7_lesion2",
+      "8_lesion2",
+      "30_lesion1"
+    ]
+  }
+}
+REPORT: /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/outputs/index.html

@@ -1,0 +1,5 @@
+Using Python 3.10.12 environment at: .envs/cutie
+Resolved 121 packages in 5ms
+Prepared 1 package in 1ms
+Installed 1 package in 13ms
+ + editables==0.5

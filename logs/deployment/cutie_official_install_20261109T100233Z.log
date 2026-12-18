@@ -1,0 +1,41 @@
+Using Python 3.10.12 environment at: .envs/cutie
+Resolved 1 package in 2ms
+   Building cutie @ file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie
+  × Failed to build `cutie @
+  │ file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `hatchling.build.build_editable` failed (exit status: 1)
+
+      [stderr]
+      Traceback (most recent call last):
+        File "<string>", line 11, in <module>
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/cutie/lib/python3.10/site-packages/hatchling/build.py",
+      line 83, in build_editable
+          return os.path.basename(next(builder.build(directory=wheel_directory,
+      versions=['editable'])))
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/cutie/lib/python3.10/site-packages/hatchling/builders/plugin/interface.py",
+      line 155, in build
+          artifact = version_api[version](directory, **build_data)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/cutie/lib/python3.10/site-packages/hatchling/builders/wheel.py",
+      line 496, in build_editable
+          return self.build_editable_detection(directory, **build_data)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/cutie/lib/python3.10/site-packages/hatchling/builders/wheel.py",
+      line 499, in build_editable_detection
+          from editables import EditableProject
+      ModuleNotFoundError: No module named 'editables'
+
+      hint: This error likely indicates that `cutie@1.0.0` depends on
+      `editables`, but doesn't declare it as a build dependency. If
+      `cutie` is a first-party package, consider adding `editables`
+      to its `build-system.requires`. Otherwise, either add it to your
+      `pyproject.toml` under:
+
+      [tool.uv.extra-build-dependencies]
+      cutie = ["editables"]
+
+      or `uv pip install editables` into the environment and re-run with
+      `--no-build-isolation`.

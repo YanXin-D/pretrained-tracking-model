@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/scripts/run_model.py", line 7, in <module>
+    from src.inference.worker import main
+  File "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/src/inference/worker.py", line 17, in <module>
+    import yaml
+ModuleNotFoundError: No module named 'yaml'

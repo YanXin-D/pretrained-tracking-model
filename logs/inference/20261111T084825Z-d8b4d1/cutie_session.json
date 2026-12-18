@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "session_id": "20261111T084825Z-d8b4d1-cutie-0ad17718",
+  "model": "cutie",
+  "physical_gpu": "1",
+  "samples": [
+    {
+      "sample": "2_lesion1",
+      "status": "complete",
+      "tracking_s": 1.1979932337999344
+    }
+  ],
+  "model_load_s": 2.7960847970098257,
+  "gpu": "NVIDIA L40S",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "checkpoint_sha256": "9c05402ee36d3a356fb72715d263ba7e1ea06ad3bada48c1306491792da43023",
+  "session_wall_s": 5.366868754848838
+}

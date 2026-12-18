@@ -1,0 +1,4 @@
+INPUT 2_lesion1: 18 frames 768x576
+START cutie on GPU 1
+END cutie exit=0 process_wall=7.195s log=/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/logs/inference/20261111T084825Z-d8b4d1/cutie.log
+RUN 20261111T084825Z-d8b4d1 status=complete wall=7.332s

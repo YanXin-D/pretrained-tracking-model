@@ -1,0 +1,17 @@
+# Official XMem dependencies plus required PyTorch/torchvision/OpenCV and build pins.
+progressbar2
+gdown
+gitpython
+hickle
+tensorboard
+numpy
+thinplate @ file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.cache/wheelhouse/thinplate-1.0.0-py3-none-any.whl
+torch==2.5.1+cu124
+torchvision==0.20.1+cu124
+numpy==1.26.4
+pillow==10.4.0
+opencv-python==4.10.0.84
+setuptools==75.6.0
+wheel==0.45.1
+packaging==24.2
+pip==24.3.1

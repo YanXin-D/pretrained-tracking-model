@@ -1,0 +1,31 @@
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie/cutie/utils/tensor_utils.py:48: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie/cutie/model/modules.py:79: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie/cutie/model/transformer/object_summarizer.py:78: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie/cutie/model/big_modules.py:289: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie/cutie/model/modules.py:62: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+{
+  "status": "passed",
+  "test": "synthetic installation smoke; not ultrasound validation",
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA L40S",
+  "source": "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie/cutie/model/cutie.py",
+  "initialization": "frame 0 mask only",
+  "api": "InferenceCore.step",
+  "frames": [
+    0,
+    1,
+    2
+  ],
+  "output_shape": [
+    255,
+    341
+  ],
+  "max_internal_size_for_smoke": 128,
+  "pretrained_parameters_complete": true
+}

@@ -1,0 +1,198 @@
+Fetching: filelock-4.2.9-py3-none-any.whl
+Cached: antlr4-python3-runtime-4.9.3.tar.gz
+Cached: iopath-0.1.10.tar.gz
+Cached: fsspec-2026.9.0-py3-none-any.whl
+Fetching: markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Cached: hydra_core-1.3.2-py3-none-any.whl
+Cached: jinja2-3.1.6-py3-none-any.whl
+Fetching: networkx-3.7-py3-none-any.whl
+Cached: mpmath-1.3.0-py3-none-any.whl
+Cached: ninja-1.11.1.3-py3-none-manylinux_2_12_x86_64.manylinux2010_x86_64.whl
+Fetching: numpy-2.1.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl: 22985/22985 bytes
+Complete: .cache/wheelhouse/markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl sha256=8e124f974786f831d6043728e38296969d3579db8896fe004682f5758e613581
+Cached: nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl
+filelock-4.2.9-py3-none-any.whl: 164734/164734 bytes
+Complete: .cache/wheelhouse/filelock-4.2.9-py3-none-any.whl sha256=a379c50a729e5b68c8519a4d26489f755d9769960a236ecd838190e2a78db2e9
+Cached: nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl
+networkx-3.7-py3-none-any.whl: 2142205/2142205 bytes
+Complete: .cache/wheelhouse/networkx-3.7-py3-none-any.whl sha256=e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0
+Cached: nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Cached: omegaconf-2.3.1-py3-none-any.whl
+Cached: opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Cached: packaging-24.2-py3-none-any.whl
+Fetching: pillow-10.4.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Cached: nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl
+Cached: pip-24.3.1-py3-none-any.whl
+Cached: portalocker-4.4.2-py3-none-any.whl
+Fetching: pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+numpy-2.1.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 8388608/16043185 bytes
+numpy-2.1.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 16043185/16043185 bytes
+Cached: nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl
+Cached: setuptools-75.6.0-py3-none-any.whl
+Fetching: SimpleITK-2.4.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Complete: .cache/wheelhouse/numpy-2.1.3-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=2312b2aa89e1f43ecea6da6ea9a810d06aae08321609d8dc0d0eda6d946a541b
+Cached: sympy-1.13.1-py3-none-any.whl
+Fetching: torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl
+pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl: 807870/807870 bytes
+Complete: .cache/wheelhouse/pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl sha256=ba1cc08a7ccde2d2ec775841541641e4548226580ab850948cbfda66a1befcdc
+Fetching: torchvision-0.20.1+cu124-cp312-cp312-linux_x86_64.whl
+pillow-10.4.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 4459973/4459973 bytes
+Complete: .cache/wheelhouse/pillow-10.4.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=bf2342ac639c4cf38799a44950bbc2dfcb685f052b9e262f446482afaf4bffca
+Cached: tqdm-4.70.1-py3-none-any.whl
+Fetching: triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 8388608/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 16777216/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 25165824/908202405 bytes
+SimpleITK-2.4.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 8388608/52344521 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 33554432/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 41943040/908202405 bytes
+SimpleITK-2.4.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 16777216/52344521 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 50331648/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 58720256/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 67108864/908202405 bytes
+SimpleITK-2.4.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 25165824/52344521 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 75497472/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 83886080/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 92274688/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 100663296/908202405 bytes
+SimpleITK-2.4.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 33554432/52344521 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 109051904/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 117440512/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 125829120/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 134217728/908202405 bytes
+SimpleITK-2.4.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 35567305/52344521 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 142606336/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 150994944/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 159383552/908202405 bytes
+torchvision-0.20.1+cu124-cp312-cp312-linux_x86_64.whl: 7287066/7287066 bytes
+SimpleITK-2.4.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 43955913/52344521 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 167772160/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 176160768/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 184549376/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 192937984/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 8388608/209551444 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 201326592/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 16777216/209551444 bytes
+Complete: .cache/wheelhouse/torchvision-0.20.1+cu124-cp312-cp312-linux_x86_64.whl sha256=d1053ec5054549e7dac2613b151bffe323f3c924939d296df4d7d34925aaf3ad
+Cached: typing_extensions-4.16.0-py3-none-any.whl
+Cached: wheel-0.45.1-py3-none-any.whl
+SimpleITK-2.4.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 52344521/52344521 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 209715200/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 25165824/209551444 bytes
+Complete: .cache/wheelhouse/SimpleITK-2.4.0-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=91a8eaec0383d39f5a39b4307d0310611dad08182e709dd0fe1e788f80f24b35
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 218103808/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 226492416/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 33554432/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 41943040/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 50331648/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 58720256/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 67108864/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 75497472/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 83886080/209551444 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 234881024/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 92274688/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 100663296/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 109051904/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 117440512/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 125829120/209551444 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 243269632/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 251658240/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 260046848/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 268435456/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 134217728/209551444 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 276824064/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 285212672/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 293601280/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 142442580/209551444 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 301989888/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 150831188/209551444 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 310378496/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 318767104/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 159219796/209551444 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 327155712/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 167608404/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 175997012/209551444 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 335544320/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 184385620/209551444 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 343932928/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 352321536/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 360710144/908202405 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 192774228/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 201162836/209551444 bytes
+triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 209551444/209551444 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 369098752/908202405 bytes
+Complete: .cache/wheelhouse/triton-3.1.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=c8182f42fd8080a7d39d666814fa36c5e30cc00ea7eeeb1a2983dbb4c99a0fdc
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 377487360/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 385875968/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 394264576/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 402653184/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 411041792/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 419430400/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 427819008/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 436207616/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 444596224/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 452984832/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 461373440/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 469762048/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 478150656/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 486539264/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 494927872/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 503316480/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 511705088/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 520093696/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 528482304/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 536870912/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 545259520/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 553648128/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 562036736/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 570425344/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 578813952/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 587202560/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 595591168/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 603979776/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 612368384/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 620756992/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 629145600/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 637534208/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 645922816/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 654311424/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 662700032/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 671088640/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 679477248/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 687865856/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 696254464/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 704643072/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 713031680/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 721420288/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 729808896/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 738197504/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 746586112/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 754974720/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 763363328/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 771751936/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 780140544/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 788529152/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 796917760/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 805306368/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 813694976/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 822083584/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 830472192/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 838860800/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 847249408/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 849482149/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 857870757/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 866259365/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 874647973/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 883036581/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 891425189/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 899813797/908202405 bytes
+torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl: 908202405/908202405 bytes
+Complete: .cache/wheelhouse/torch-2.5.1+cu124-cp312-cp312-linux_x86_64.whl sha256=bf6484bfe5bc4f92a4a1a1bf553041505e19a911f717065330eb061afe0e14d7

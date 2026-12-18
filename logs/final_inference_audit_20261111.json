@@ -1,0 +1,11 @@
+{
+  "base_python_package_snapshot_unchanged": true,
+  "official_working_tree_changes": {
+    "sam2": "",
+    "cutie": "",
+    "medsam2": "M sam2/_C.so",
+    "xmem": ""
+  },
+  "viewer_validation": "passed",
+  "output_validation": "passed"
+}

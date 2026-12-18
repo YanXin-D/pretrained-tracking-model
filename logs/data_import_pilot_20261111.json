@@ -1,0 +1,13 @@
+{
+  "width": 768,
+  "height": 576,
+  "frame_count": 18,
+  "fps": "5",
+  "codec": "h264",
+  "pixel_format": "yuv420p",
+  "encoding": "libx264 CRF 12, medium; lossy RGB-to-YUV420 encoding",
+  "decoded_frame_count_and_timestamps_verified": true,
+  "source_numeric_id": "2",
+  "opencv_decode_verified": true,
+  "opencv_decoded_frames": 18
+}

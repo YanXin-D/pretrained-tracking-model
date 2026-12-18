@@ -1,0 +1,35 @@
+LOADED cutie 2.610s
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie/cutie/utils/tensor_utils.py:48: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie/cutie/model/modules.py:79: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie/cutie/model/transformer/object_summarizer.py:78: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie/cutie/model/big_modules.py:289: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie/cutie/model/modules.py:62: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast(enabled=False):
+COMPLETE cutie/2_lesion1 tracking=1.102s export=0.854s empty=0
+COMPLETE cutie/3_lesion1 tracking=0.369s export=0.917s empty=0
+COMPLETE cutie/4_lesion1 tracking=0.407s export=0.914s empty=4
+COMPLETE cutie/6_lesion1 tracking=0.452s export=0.985s empty=0
+COMPLETE cutie/6_lesion2 tracking=0.453s export=0.998s empty=0
+COMPLETE cutie/7_lesion1 tracking=0.416s export=0.917s empty=0
+COMPLETE cutie/7_lesion2 tracking=0.418s export=0.859s empty=7
+COMPLETE cutie/8_lesion1 tracking=0.808s export=1.802s empty=2
+COMPLETE cutie/8_lesion2 tracking=0.805s export=1.756s empty=5
+COMPLETE cutie/9_lesion1 tracking=0.369s export=0.914s empty=0
+COMPLETE cutie/10_lesion1 tracking=0.152s export=0.531s empty=0
+COMPLETE cutie/11_lesion1 tracking=0.245s export=0.741s empty=0
+COMPLETE cutie/12_lesion1 tracking=0.135s export=0.516s empty=0
+COMPLETE cutie/12_lesion2 tracking=0.135s export=0.510s empty=0
+COMPLETE cutie/12_lesion3 tracking=0.134s export=0.482s empty=0
+COMPLETE cutie/12_lesion4 tracking=0.135s export=0.509s empty=0
+COMPLETE cutie/19_lesion1 tracking=0.189s export=0.631s empty=0
+COMPLETE cutie/26_lesion1 tracking=0.447s export=0.967s empty=0
+COMPLETE cutie/30_lesion1 tracking=0.562s export=1.098s empty=1
+COMPLETE cutie/33_lesion1 tracking=0.347s export=0.861s empty=0
+COMPLETE cutie/34_lesion1 tracking=0.345s export=0.835s empty=0
+COMPLETE cutie/34_lesion2 tracking=0.344s export=0.819s empty=0
+COMPLETE cutie/36_lesion1 tracking=0.401s export=0.929s empty=0
+COMPLETE cutie/37_lesion2 tracking=0.401s export=0.914s empty=0

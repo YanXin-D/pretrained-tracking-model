@@ -1,0 +1,8 @@
+Using Python 3.10.12 environment at: .envs/sam2
+Resolved 4 packages in 1ms
+Prepared 4 packages in 64ms
+Installed 4 packages in 20ms
+ + packaging==24.2
+ + pip==24.3.1
+ + setuptools==75.6.0
+ + wheel==0.45.1

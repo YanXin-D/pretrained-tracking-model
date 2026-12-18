@@ -1,0 +1,7 @@
+# Four independent inference environments are already deployed.
+# Do not merge their dependencies into the base environment.
+# Install from envs/locks/{sam2,cutie,medsam2,xmem}.txt with the corresponding
+# isolated interpreter. See README.md for hash-verified sync and source install.
+# The coordinator/exporter uses the existing Cutie environment.
+# The Gradio app uses .envs/viewer with envs/locks/viewer.txt.
+# Python entrypoints re-execute the appropriate isolated interpreter.

@@ -1,0 +1,211 @@
+{
+  "run_id": "20261111T085817Z-ecd840",
+  "status": "complete",
+  "samples": [
+    "2_lesion1",
+    "3_lesion1",
+    "4_lesion1",
+    "6_lesion1",
+    "6_lesion2",
+    "7_lesion1",
+    "7_lesion2",
+    "8_lesion1",
+    "8_lesion2",
+    "9_lesion1",
+    "10_lesion1",
+    "11_lesion1",
+    "12_lesion1",
+    "12_lesion2",
+    "12_lesion3",
+    "12_lesion4",
+    "19_lesion1",
+    "26_lesion1",
+    "30_lesion1",
+    "33_lesion1",
+    "34_lesion1",
+    "34_lesion2",
+    "36_lesion1",
+    "37_lesion2"
+  ],
+  "models": [
+    "sam2",
+    "cutie",
+    "medsam2",
+    "xmem"
+  ],
+  "physical_gpu": 1,
+  "frame_cache": [
+    {
+      "sample": "2_lesion1",
+      "frames": 18,
+      "cache_reused": true,
+      "prepare_s": 0.0
+    },
+    {
+      "sample": "3_lesion1",
+      "frames": 21,
+      "cache_reused": false,
+      "prepare_s": 0.19522446766495705
+    },
+    {
+      "sample": "4_lesion1",
+      "frames": 23,
+      "cache_reused": false,
+      "prepare_s": 0.1881253905594349
+    },
+    {
+      "sample": "6_lesion1",
+      "frames": 26,
+      "cache_reused": false,
+      "prepare_s": 0.2032211311161518
+    },
+    {
+      "sample": "6_lesion2",
+      "frames": 26,
+      "cache_reused": true,
+      "prepare_s": 0.0
+    },
+    {
+      "sample": "7_lesion1",
+      "frames": 24,
+      "cache_reused": false,
+      "prepare_s": 0.1851031817495823
+    },
+    {
+      "sample": "7_lesion2",
+      "frames": 24,
+      "cache_reused": true,
+      "prepare_s": 0.0
+    },
+    {
+      "sample": "8_lesion1",
+      "frames": 45,
+      "cache_reused": false,
+      "prepare_s": 0.37878546863794327
+    },
+    {
+      "sample": "8_lesion2",
+      "frames": 45,
+      "cache_reused": true,
+      "prepare_s": 0.0
+    },
+    {
+      "sample": "9_lesion1",
+      "frames": 21,
+      "cache_reused": false,
+      "prepare_s": 0.1746926363557577
+    },
+    {
+      "sample": "10_lesion1",
+      "frames": 9,
+      "cache_reused": false,
+      "prepare_s": 0.08120737411081791
+    },
+    {
+      "sample": "11_lesion1",
+      "frames": 14,
+      "cache_reused": false,
+      "prepare_s": 0.10366539657115936
+    },
+    {
+      "sample": "12_lesion1",
+      "frames": 8,
+      "cache_reused": false,
+      "prepare_s": 0.06000742316246033
+    },
+    {
+      "sample": "12_lesion2",
+      "frames": 8,
+      "cache_reused": true,
+      "prepare_s": 0.0
+    },
+    {
+      "sample": "12_lesion3",
+      "frames": 8,
+      "cache_reused": true,
+      "prepare_s": 0.0
+    },
+    {
+      "sample": "12_lesion4",
+      "frames": 8,
+      "cache_reused": true,
+      "prepare_s": 0.0
+    },
+    {
+      "sample": "19_lesion1",
+      "frames": 11,
+      "cache_reused": false,
+      "prepare_s": 0.08019167184829712
+    },
+    {
+      "sample": "26_lesion1",
+      "frames": 26,
+      "cache_reused": false,
+      "prepare_s": 0.14481819234788418
+    },
+    {
+      "sample": "30_lesion1",
+      "frames": 32,
+      "cache_reused": false,
+      "prepare_s": 0.16946052014827728
+    },
+    {
+      "sample": "33_lesion1",
+      "frames": 20,
+      "cache_reused": false,
+      "prepare_s": 0.12538117542862892
+    },
+    {
+      "sample": "34_lesion1",
+      "frames": 20,
+      "cache_reused": false,
+      "prepare_s": 0.12143801711499691
+    },
+    {
+      "sample": "34_lesion2",
+      "frames": 20,
+      "cache_reused": true,
+      "prepare_s": 0.0
+    },
+    {
+      "sample": "36_lesion1",
+      "frames": 23,
+      "cache_reused": false,
+      "prepare_s": 0.1449193563312292
+    },
+    {
+      "sample": "37_lesion2",
+      "frames": 23,
+      "cache_reused": true,
+      "prepare_s": 0.0
+    }
+  ],
+  "model_sessions": [
+    {
+      "model": "sam2",
+      "exit_code": 0,
+      "process_wall_s": 59.89714344218373,
+      "log": "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/logs/inference/20261111T085817Z-ecd840/sam2.log"
+    },
+    {
+      "model": "cutie",
+      "exit_code": 0,
+      "process_wall_s": 38.916900457814336,
+      "log": "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/logs/inference/20261111T085817Z-ecd840/cutie.log"
+    },
+    {
+      "model": "medsam2",
+      "exit_code": 0,
+      "process_wall_s": 39.73132166266441,
+      "log": "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/logs/inference/20261111T085817Z-ecd840/medsam2.log"
+    },
+    {
+      "model": "xmem",
+      "exit_code": 0,
+      "process_wall_s": 35.47087712213397,
+      "log": "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/logs/inference/20261111T085817Z-ecd840/xmem.log"
+    }
+  ],
+  "preflight_and_cache_s": 2.490727635100484,
+  "total_wall_s": 176.80743699520826
+}

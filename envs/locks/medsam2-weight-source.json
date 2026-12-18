@@ -1,0 +1,18 @@
+{
+  "repository": "https://huggingface.co/wanglab/MedSAM2",
+  "revision": "e4a6f35edd7e091619cbc0750f462f1574e23955",
+  "weight_license": "cc-by-sa-4.0",
+  "license_source": "https://huggingface.co/wanglab/MedSAM2/blob/e4a6f35edd7e091619cbc0750f462f1574e23955/README.md",
+  "weights": [
+    {
+      "rfilename": "MedSAM2_latest.pt",
+      "blobId": "57691a8f0dfe0b025e11de10bea76bdce21e55a1",
+      "size": 156040129,
+      "lfs": {
+        "sha256": "c92743b99f00d078bf32a3afcc38aaa9faf1c1692dffe3eaa7a90938c1991060",
+        "size": 156040129,
+        "pointerSize": 134
+      }
+    }
+  ]
+}

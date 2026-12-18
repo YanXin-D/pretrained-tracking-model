@@ -1,0 +1,73 @@
+LOADED medsam2 0.568s
+frame loading (JPEG):   0%|          | 0/18 [00:00<?, ?it/s]frame loading (JPEG):  56%|█████▌    | 10/18 [00:00<00:00, 98.96it/s]frame loading (JPEG): 100%|██████████| 18/18 [00:00<00:00, 100.06it/s]
+propagate in video:   0%|          | 0/18 [00:00<?, ?it/s]propagate in video:  39%|███▉      | 7/18 [00:00<00:00, 69.69it/s]propagate in video:  83%|████████▎ | 15/18 [00:00<00:00, 72.56it/s]propagate in video: 100%|██████████| 18/18 [00:00<00:00, 72.44it/s]
+COMPLETE medsam2/2_lesion1 tracking=1.017s export=0.820s empty=0
+frame loading (JPEG):   0%|          | 0/21 [00:00<?, ?it/s]frame loading (JPEG):  48%|████▊     | 10/21 [00:00<00:00, 98.74it/s]frame loading (JPEG): 100%|██████████| 21/21 [00:00<00:00, 100.77it/s]frame loading (JPEG): 100%|██████████| 21/21 [00:00<00:00, 100.41it/s]
+propagate in video:   0%|          | 0/21 [00:00<?, ?it/s]propagate in video:  43%|████▎     | 9/21 [00:00<00:00, 85.20it/s]propagate in video:  86%|████████▌ | 18/21 [00:00<00:00, 79.48it/s]propagate in video: 100%|██████████| 21/21 [00:00<00:00, 79.59it/s]
+COMPLETE medsam2/3_lesion1 tracking=0.498s export=0.947s empty=0
+frame loading (JPEG):   0%|          | 0/23 [00:00<?, ?it/s]frame loading (JPEG):  48%|████▊     | 11/23 [00:00<00:00, 100.34it/s]frame loading (JPEG):  96%|█████████▌| 22/23 [00:00<00:00, 102.21it/s]frame loading (JPEG): 100%|██████████| 23/23 [00:00<00:00, 101.95it/s]
+propagate in video:   0%|          | 0/23 [00:00<?, ?it/s]propagate in video:  39%|███▉      | 9/23 [00:00<00:00, 84.99it/s]propagate in video:  78%|███████▊  | 18/23 [00:00<00:00, 79.45it/s]propagate in video: 100%|██████████| 23/23 [00:00<00:00, 79.18it/s]
+COMPLETE medsam2/4_lesion1 tracking=0.542s export=0.950s empty=0
+frame loading (JPEG):   0%|          | 0/26 [00:00<?, ?it/s]frame loading (JPEG):  42%|████▏     | 11/26 [00:00<00:00, 105.12it/s]frame loading (JPEG):  85%|████████▍ | 22/26 [00:00<00:00, 105.75it/s]frame loading (JPEG): 100%|██████████| 26/26 [00:00<00:00, 105.76it/s]
+propagate in video:   0%|          | 0/26 [00:00<?, ?it/s]propagate in video:  35%|███▍      | 9/26 [00:00<00:00, 85.39it/s]propagate in video:  69%|██████▉   | 18/26 [00:00<00:00, 79.11it/s]propagate in video: 100%|██████████| 26/26 [00:00<00:00, 77.74it/s]propagate in video: 100%|██████████| 26/26 [00:00<00:00, 78.67it/s]
+COMPLETE medsam2/6_lesion1 tracking=0.604s export=0.985s empty=0
+frame loading (JPEG):   0%|          | 0/26 [00:00<?, ?it/s]frame loading (JPEG):  42%|████▏     | 11/26 [00:00<00:00, 101.78it/s]frame loading (JPEG):  85%|████████▍ | 22/26 [00:00<00:00, 102.90it/s]frame loading (JPEG): 100%|██████████| 26/26 [00:00<00:00, 102.80it/s]
+propagate in video:   0%|          | 0/26 [00:00<?, ?it/s]propagate in video:  35%|███▍      | 9/26 [00:00<00:00, 85.25it/s]propagate in video:  69%|██████▉   | 18/26 [00:00<00:00, 79.72it/s]propagate in video: 100%|██████████| 26/26 [00:00<00:00, 77.90it/s]propagate in video: 100%|██████████| 26/26 [00:00<00:00, 78.89it/s]
+COMPLETE medsam2/6_lesion2 tracking=0.610s export=1.042s empty=0
+frame loading (JPEG):   0%|          | 0/24 [00:00<?, ?it/s]frame loading (JPEG):  46%|████▌     | 11/24 [00:00<00:00, 101.81it/s]frame loading (JPEG):  92%|█████████▏| 22/24 [00:00<00:00, 103.31it/s]frame loading (JPEG): 100%|██████████| 24/24 [00:00<00:00, 103.05it/s]
+propagate in video:   0%|          | 0/24 [00:00<?, ?it/s]propagate in video:  38%|███▊      | 9/24 [00:00<00:00, 85.06it/s]propagate in video:  75%|███████▌  | 18/24 [00:00<00:00, 79.59it/s]propagate in video: 100%|██████████| 24/24 [00:00<00:00, 79.20it/s]
+COMPLETE medsam2/7_lesion1 tracking=0.564s export=0.953s empty=0
+frame loading (JPEG):   0%|          | 0/24 [00:00<?, ?it/s]frame loading (JPEG):  46%|████▌     | 11/24 [00:00<00:00, 104.59it/s]frame loading (JPEG):  92%|█████████▏| 22/24 [00:00<00:00, 105.82it/s]frame loading (JPEG): 100%|██████████| 24/24 [00:00<00:00, 105.60it/s]
+propagate in video:   0%|          | 0/24 [00:00<?, ?it/s]propagate in video:  38%|███▊      | 9/24 [00:00<00:00, 85.23it/s]propagate in video:  75%|███████▌  | 18/24 [00:00<00:00, 79.36it/s]propagate in video: 100%|██████████| 24/24 [00:00<00:00, 79.01it/s]
+COMPLETE medsam2/7_lesion2 tracking=0.557s export=0.935s empty=0
+frame loading (JPEG):   0%|          | 0/45 [00:00<?, ?it/s]frame loading (JPEG):  24%|██▍       | 11/45 [00:00<00:00, 101.71it/s]frame loading (JPEG):  49%|████▉     | 22/45 [00:00<00:00, 103.67it/s]frame loading (JPEG):  73%|███████▎  | 33/45 [00:00<00:00, 104.55it/s]frame loading (JPEG):  98%|█████████▊| 44/45 [00:00<00:00, 105.24it/s]frame loading (JPEG): 100%|██████████| 45/45 [00:00<00:00, 104.61it/s]
+propagate in video:   0%|          | 0/45 [00:00<?, ?it/s]propagate in video:  20%|██        | 9/45 [00:00<00:00, 84.40it/s]propagate in video:  40%|████      | 18/45 [00:00<00:00, 79.16it/s]propagate in video:  58%|█████▊    | 26/45 [00:00<00:00, 77.25it/s]propagate in video:  76%|███████▌  | 34/45 [00:00<00:00, 76.56it/s]propagate in video:  93%|█████████▎| 42/45 [00:00<00:00, 75.94it/s]propagate in video: 100%|██████████| 45/45 [00:00<00:00, 76.89it/s]
+COMPLETE medsam2/8_lesion1 tracking=1.053s export=1.723s empty=0
+frame loading (JPEG):   0%|          | 0/45 [00:00<?, ?it/s]frame loading (JPEG):  24%|██▍       | 11/45 [00:00<00:00, 100.55it/s]frame loading (JPEG):  49%|████▉     | 22/45 [00:00<00:00, 102.07it/s]frame loading (JPEG):  73%|███████▎  | 33/45 [00:00<00:00, 101.08it/s]frame loading (JPEG):  98%|█████████▊| 44/45 [00:00<00:00, 102.30it/s]frame loading (JPEG): 100%|██████████| 45/45 [00:00<00:00, 101.92it/s]
+propagate in video:   0%|          | 0/45 [00:00<?, ?it/s]propagate in video:  20%|██        | 9/45 [00:00<00:00, 84.45it/s]propagate in video:  40%|████      | 18/45 [00:00<00:00, 79.43it/s]propagate in video:  58%|█████▊    | 26/45 [00:00<00:00, 78.07it/s]propagate in video:  76%|███████▌  | 34/45 [00:00<00:00, 77.37it/s]propagate in video:  93%|█████████▎| 42/45 [00:00<00:00, 76.73it/s]propagate in video: 100%|██████████| 45/45 [00:00<00:00, 77.55it/s]
+COMPLETE medsam2/8_lesion2 tracking=1.058s export=1.784s empty=0
+frame loading (JPEG):   0%|          | 0/21 [00:00<?, ?it/s]frame loading (JPEG):  52%|█████▏    | 11/21 [00:00<00:00, 103.86it/s]frame loading (JPEG): 100%|██████████| 21/21 [00:00<00:00, 104.09it/s]
+propagate in video:   0%|          | 0/21 [00:00<?, ?it/s]propagate in video:  43%|████▎     | 9/21 [00:00<00:00, 85.62it/s]propagate in video:  86%|████████▌ | 18/21 [00:00<00:00, 79.94it/s]propagate in video: 100%|██████████| 21/21 [00:00<00:00, 80.03it/s]
+COMPLETE medsam2/9_lesion1 tracking=0.489s export=0.938s empty=0
+frame loading (JPEG):   0%|          | 0/9 [00:00<?, ?it/s]frame loading (JPEG): 100%|██████████| 9/9 [00:00<00:00, 102.89it/s]
+propagate in video:   0%|          | 0/9 [00:00<?, ?it/s]propagate in video: 100%|██████████| 9/9 [00:00<00:00, 85.37it/s]propagate in video: 100%|██████████| 9/9 [00:00<00:00, 85.25it/s]
+COMPLETE medsam2/10_lesion1 tracking=0.212s export=0.521s empty=7
+frame loading (JPEG):   0%|          | 0/14 [00:00<?, ?it/s]frame loading (JPEG):  79%|███████▊  | 11/14 [00:00<00:00, 103.37it/s]frame loading (JPEG): 100%|██████████| 14/14 [00:00<00:00, 103.30it/s]
+propagate in video:   0%|          | 0/14 [00:00<?, ?it/s]propagate in video:  64%|██████▍   | 9/14 [00:00<00:00, 85.88it/s]propagate in video: 100%|██████████| 14/14 [00:00<00:00, 82.32it/s]
+COMPLETE medsam2/11_lesion1 tracking=0.326s export=0.750s empty=0
+frame loading (JPEG):   0%|          | 0/8 [00:00<?, ?it/s]frame loading (JPEG): 100%|██████████| 8/8 [00:00<00:00, 102.21it/s]
+propagate in video:   0%|          | 0/8 [00:00<?, ?it/s]propagate in video: 100%|██████████| 8/8 [00:00<00:00, 86.98it/s]
+COMPLETE medsam2/12_lesion1 tracking=0.188s export=0.499s empty=0
+frame loading (JPEG):   0%|          | 0/8 [00:00<?, ?it/s]frame loading (JPEG): 100%|██████████| 8/8 [00:00<00:00, 104.53it/s]
+propagate in video:   0%|          | 0/8 [00:00<?, ?it/s]propagate in video: 100%|██████████| 8/8 [00:00<00:00, 87.25it/s]
+COMPLETE medsam2/12_lesion2 tracking=0.184s export=0.532s empty=0
+frame loading (JPEG):   0%|          | 0/8 [00:00<?, ?it/s]frame loading (JPEG): 100%|██████████| 8/8 [00:00<00:00, 100.97it/s]
+propagate in video:   0%|          | 0/8 [00:00<?, ?it/s]propagate in video: 100%|██████████| 8/8 [00:00<00:00, 87.02it/s]
+COMPLETE medsam2/12_lesion3 tracking=0.187s export=0.469s empty=0
+frame loading (JPEG):   0%|          | 0/8 [00:00<?, ?it/s]frame loading (JPEG): 100%|██████████| 8/8 [00:00<00:00, 93.72it/s]
+propagate in video:   0%|          | 0/8 [00:00<?, ?it/s]propagate in video: 100%|██████████| 8/8 [00:00<00:00, 86.77it/s]
+COMPLETE medsam2/12_lesion4 tracking=0.196s export=0.516s empty=0
+frame loading (JPEG):   0%|          | 0/11 [00:00<?, ?it/s]frame loading (JPEG): 100%|██████████| 11/11 [00:00<00:00, 101.55it/s]frame loading (JPEG): 100%|██████████| 11/11 [00:00<00:00, 101.42it/s]
+propagate in video:   0%|          | 0/11 [00:00<?, ?it/s]propagate in video:  82%|████████▏ | 9/11 [00:00<00:00, 85.52it/s]propagate in video: 100%|██████████| 11/11 [00:00<00:00, 83.69it/s]
+COMPLETE medsam2/19_lesion1 tracking=0.260s export=0.629s empty=0
+frame loading (JPEG):   0%|          | 0/26 [00:00<?, ?it/s]frame loading (JPEG):  42%|████▏     | 11/26 [00:00<00:00, 102.38it/s]frame loading (JPEG):  85%|████████▍ | 22/26 [00:00<00:00, 102.67it/s]frame loading (JPEG): 100%|██████████| 26/26 [00:00<00:00, 102.89it/s]
+propagate in video:   0%|          | 0/26 [00:00<?, ?it/s]propagate in video:  35%|███▍      | 9/26 [00:00<00:00, 85.61it/s]propagate in video:  69%|██████▉   | 18/26 [00:00<00:00, 79.64it/s]propagate in video: 100%|██████████| 26/26 [00:00<00:00, 77.92it/s]propagate in video: 100%|██████████| 26/26 [00:00<00:00, 78.92it/s]
+COMPLETE medsam2/26_lesion1 tracking=0.609s export=0.924s empty=0
+frame loading (JPEG):   0%|          | 0/32 [00:00<?, ?it/s]frame loading (JPEG):  34%|███▍      | 11/32 [00:00<00:00, 102.63it/s]frame loading (JPEG):  69%|██████▉   | 22/32 [00:00<00:00, 103.01it/s]frame loading (JPEG): 100%|██████████| 32/32 [00:00<00:00, 103.21it/s]
+propagate in video:   0%|          | 0/32 [00:00<?, ?it/s]propagate in video:  28%|██▊       | 9/32 [00:00<00:00, 85.40it/s]propagate in video:  56%|█████▋    | 18/32 [00:00<00:00, 79.86it/s]propagate in video:  84%|████████▍ | 27/32 [00:00<00:00, 78.36it/s]propagate in video: 100%|██████████| 32/32 [00:00<00:00, 78.78it/s]
+COMPLETE medsam2/30_lesion1 tracking=0.746s export=1.088s empty=5
+frame loading (JPEG):   0%|          | 0/20 [00:00<?, ?it/s]frame loading (JPEG):  55%|█████▌    | 11/20 [00:00<00:00, 103.22it/s]frame loading (JPEG): 100%|██████████| 20/20 [00:00<00:00, 103.89it/s]
+propagate in video:   0%|          | 0/20 [00:00<?, ?it/s]propagate in video:  45%|████▌     | 9/20 [00:00<00:00, 85.38it/s]propagate in video:  90%|█████████ | 18/20 [00:00<00:00, 79.99it/s]propagate in video: 100%|██████████| 20/20 [00:00<00:00, 80.26it/s]
+COMPLETE medsam2/33_lesion1 tracking=0.466s export=0.883s empty=0
+frame loading (JPEG):   0%|          | 0/20 [00:00<?, ?it/s]frame loading (JPEG):  55%|█████▌    | 11/20 [00:00<00:00, 103.98it/s]frame loading (JPEG): 100%|██████████| 20/20 [00:00<00:00, 104.23it/s]
+propagate in video:   0%|          | 0/20 [00:00<?, ?it/s]propagate in video:  45%|████▌     | 9/20 [00:00<00:00, 85.43it/s]propagate in video:  90%|█████████ | 18/20 [00:00<00:00, 79.79it/s]propagate in video: 100%|██████████| 20/20 [00:00<00:00, 79.99it/s]
+COMPLETE medsam2/34_lesion1 tracking=0.466s export=0.833s empty=0
+frame loading (JPEG):   0%|          | 0/20 [00:00<?, ?it/s]frame loading (JPEG):  55%|█████▌    | 11/20 [00:00<00:00, 104.36it/s]frame loading (JPEG): 100%|██████████| 20/20 [00:00<00:00, 105.06it/s]
+propagate in video:   0%|          | 0/20 [00:00<?, ?it/s]propagate in video:  45%|████▌     | 9/20 [00:00<00:00, 85.56it/s]propagate in video:  90%|█████████ | 18/20 [00:00<00:00, 80.03it/s]propagate in video: 100%|██████████| 20/20 [00:00<00:00, 80.32it/s]
+COMPLETE medsam2/34_lesion2 tracking=0.464s export=0.813s empty=0
+frame loading (JPEG):   0%|          | 0/23 [00:00<?, ?it/s]frame loading (JPEG):  48%|████▊     | 11/23 [00:00<00:00, 102.48it/s]frame loading (JPEG):  96%|█████████▌| 22/23 [00:00<00:00, 102.91it/s]frame loading (JPEG): 100%|██████████| 23/23 [00:00<00:00, 102.75it/s]
+propagate in video:   0%|          | 0/23 [00:00<?, ?it/s]propagate in video:  39%|███▉      | 9/23 [00:00<00:00, 85.39it/s]propagate in video:  78%|███████▊  | 18/23 [00:00<00:00, 79.83it/s]propagate in video: 100%|██████████| 23/23 [00:00<00:00, 79.63it/s]
+COMPLETE medsam2/36_lesion1 tracking=0.538s export=0.923s empty=0
+frame loading (JPEG):   0%|          | 0/23 [00:00<?, ?it/s]frame loading (JPEG):  48%|████▊     | 11/23 [00:00<00:00, 104.52it/s]frame loading (JPEG):  96%|█████████▌| 22/23 [00:00<00:00, 104.90it/s]frame loading (JPEG): 100%|██████████| 23/23 [00:00<00:00, 104.81it/s]
+propagate in video:   0%|          | 0/23 [00:00<?, ?it/s]propagate in video:  39%|███▉      | 9/23 [00:00<00:00, 85.51it/s]propagate in video:  78%|███████▊  | 18/23 [00:00<00:00, 80.01it/s]propagate in video: 100%|██████████| 23/23 [00:00<00:00, 79.58it/s]
+COMPLETE medsam2/37_lesion2 tracking=0.534s export=0.960s empty=0

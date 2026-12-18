@@ -1,0 +1,31 @@
+REUSED xmem/2_lesion1
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/xmem/model/network.py:145: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model_weights = torch.load(model_path, map_location=map_location)
+Hyperparameters read from the model weights: C^k=64, C^v=512, C^h=64
+Single object mode: False
+LOADED xmem 2.090s
+/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/src/models/xmem_tracker.py:47: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.clone().detach() or sourceTensor.clone().detach().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  mask = reader.resize_mask(torch.tensor(mapped, device="cuda").unsqueeze(0))[0]
+COMPLETE xmem/3_lesion1 tracking=0.948s export=0.898s empty=0
+COMPLETE xmem/4_lesion1 tracking=0.323s export=0.949s empty=0
+COMPLETE xmem/6_lesion1 tracking=0.357s export=0.996s empty=0
+COMPLETE xmem/6_lesion2 tracking=0.354s export=0.989s empty=0
+COMPLETE xmem/7_lesion1 tracking=0.334s export=0.937s empty=0
+COMPLETE xmem/7_lesion2 tracking=0.334s export=0.937s empty=4
+COMPLETE xmem/8_lesion1 tracking=0.621s export=1.810s empty=0
+COMPLETE xmem/8_lesion2 tracking=0.614s export=1.729s empty=2
+COMPLETE xmem/9_lesion1 tracking=0.289s export=0.928s empty=0
+COMPLETE xmem/10_lesion1 tracking=0.129s export=0.531s empty=0
+COMPLETE xmem/11_lesion1 tracking=0.200s export=0.741s empty=0
+COMPLETE xmem/12_lesion1 tracking=0.120s export=0.497s empty=0
+COMPLETE xmem/12_lesion2 tracking=0.117s export=0.512s empty=0
+COMPLETE xmem/12_lesion3 tracking=0.124s export=0.509s empty=0
+COMPLETE xmem/12_lesion4 tracking=0.119s export=0.494s empty=0
+COMPLETE xmem/19_lesion1 tracking=0.156s export=0.597s empty=0
+COMPLETE xmem/26_lesion1 tracking=0.350s export=0.973s empty=0
+COMPLETE xmem/30_lesion1 tracking=0.436s export=1.075s empty=1
+COMPLETE xmem/33_lesion1 tracking=0.282s export=0.877s empty=0
+COMPLETE xmem/34_lesion1 tracking=0.277s export=0.836s empty=0
+COMPLETE xmem/34_lesion2 tracking=0.280s export=0.870s empty=0
+COMPLETE xmem/36_lesion1 tracking=0.318s export=0.943s empty=0
+COMPLETE xmem/37_lesion2 tracking=0.315s export=0.916s empty=0

@@ -1,0 +1,7 @@
+Using Python 3.12.13 environment at: .envs/medsam2
+Resolved 1 package in 4.54s
+   Building medsam2 @ file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/medsam2
+      Built medsam2 @ file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/medsam2
+Prepared 1 package in 51.77s
+Installed 1 package in 0.77ms
+ + medsam2==1.0 (from file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/medsam2)

@@ -1,0 +1,4 @@
+LOADED sam2 2.581s
+frame loading (JPEG):   0%|          | 0/18 [00:00<?, ?it/s]frame loading (JPEG):  28%|██▊       | 5/18 [00:00<00:00, 43.85it/s]frame loading (JPEG):  56%|█████▌    | 10/18 [00:00<00:00, 44.36it/s]frame loading (JPEG):  83%|████████▎ | 15/18 [00:00<00:00, 44.41it/s]frame loading (JPEG): 100%|██████████| 18/18 [00:00<00:00, 44.35it/s]
+propagate in video:   0%|          | 0/18 [00:00<?, ?it/s]propagate in video:  28%|██▊       | 5/18 [00:00<00:00, 39.82it/s]propagate in video:  50%|█████     | 9/18 [00:00<00:00, 35.30it/s]propagate in video:  72%|███████▏  | 13/18 [00:00<00:00, 33.41it/s]propagate in video:  94%|█████████▍| 17/18 [00:00<00:00, 32.58it/s]propagate in video: 100%|██████████| 18/18 [00:00<00:00, 33.44it/s]
+COMPLETE sam2/2_lesion1 tracking=1.469s export=0.853s empty=0

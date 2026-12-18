@@ -1,0 +1,44 @@
+{
+  "base_environment_unchanged": true,
+  "core_source_unchanged": true,
+  "official_working_tree_changes": {
+    "sam2": "",
+    "cutie": "",
+    "medsam2": "M sam2/_C.so",
+    "xmem": ""
+  },
+  "generated_artifact_changes": {
+    "medsam2/sam2/_C.so": "8985131d277f6d29a06598dc0777a26873f7fdb8bb7e5afef7552b011688e079"
+  },
+  "models": {
+    "sam2": {
+      "status": "synthetic_smoke_passed",
+      "python": "3.10.12",
+      "checkpoint": "sam2.1_hiera_large.pt",
+      "commit": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+      "mask_files_valid": true
+    },
+    "cutie": {
+      "status": "synthetic_smoke_passed",
+      "python": "3.10.12",
+      "checkpoint": "cutie-base-mega.pth",
+      "commit": "ec5cdd4cf16f75c73ad785a2f96fb97dbad4125a",
+      "mask_files_valid": true
+    },
+    "medsam2": {
+      "status": "synthetic_smoke_passed",
+      "python": "3.12.13",
+      "checkpoint": "MedSAM2_latest.pt",
+      "commit": "332f30d420f1d1b08e2a79b3ae6a602458808383",
+      "mask_files_valid": true
+    },
+    "xmem": {
+      "status": "synthetic_smoke_passed",
+      "python": "3.10.12",
+      "checkpoint": "XMem.pth",
+      "commit": "f3b841d50df058910bbf690229ddc15fb1aef7d6",
+      "mask_files_valid": true
+    }
+  },
+  "errors": []
+}

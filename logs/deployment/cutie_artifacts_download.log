@@ -1,0 +1,333 @@
+Fetching: absl_py-2.5.1-py3-none-any.whl
+Fetching: aiofiles-23.2.1-py3-none-any.whl
+Fetching: altair-5.5.0-py3-none-any.whl
+Fetching: annotated_doc-0.0.5-py3-none-any.whl
+annotated_doc-0.0.5-py3-none-any.whl: 5302/5302 bytes
+Complete: .cache/wheelhouse/annotated_doc-0.0.5-py3-none-any.whl sha256=117bac03a25ede5df5440e855b32d556049ca169ead221505badf432fed4b101
+Fetching: annotated_types-0.8.0-py3-none-any.whl
+aiofiles-23.2.1-py3-none-any.whl: 15727/15727 bytes
+Complete: .cache/wheelhouse/aiofiles-23.2.1-py3-none-any.whl sha256=19297512c647d4b27a2cf7c34caa7e405c0d60b5560618a29a9fe027b18b0107
+Cached: antlr4-python3-runtime-4.9.3.tar.gz
+Fetching: anyio-4.16.0-py3-none-any.whl
+absl_py-2.5.1-py3-none-any.whl: 137673/137673 bytes
+Complete: .cache/wheelhouse/absl_py-2.5.1-py3-none-any.whl sha256=721200f2f0e9960f2ca9dc3a2a706b201f5f75d812c158f059cbbe29eeafbdb8
+Fetching: attrs-26.1.0-py3-none-any.whl
+altair-5.5.0-py3-none-any.whl: 731200/731200 bytes
+Complete: .cache/wheelhouse/altair-5.5.0-py3-none-any.whl sha256=91a310b926508d560fe0148d02a194f38b824122641ef528113d029fcd129f8c
+Fetching: av-13.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+annotated_types-0.8.0-py3-none-any.whl: 13427/13427 bytes
+Complete: .cache/wheelhouse/annotated_types-0.8.0-py3-none-any.whl sha256=f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0
+Fetching: beautifulsoup4-4.15.0-py3-none-any.whl
+anyio-4.16.0-py3-none-any.whl: 134521/134521 bytes
+Complete: .cache/wheelhouse/anyio-4.16.0-py3-none-any.whl sha256=c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026
+Fetching: cchardet-2.1.7.tar.gz
+attrs-26.1.0-py3-none-any.whl: 67548/67548 bytes
+Complete: .cache/wheelhouse/attrs-26.1.0-py3-none-any.whl sha256=c647aa4a12dfbad9333ca4e71fe62ddc36f4e63b2d260a37a8b83d2f043ac309
+Fetching: certifi-2026.10.23-py3-none-any.whl
+beautifulsoup4-4.15.0-py3-none-any.whl: 109924/109924 bytes
+Complete: .cache/wheelhouse/beautifulsoup4-4.15.0-py3-none-any.whl sha256=d6f88de62e1d4e38ecb1077eb9724cd0eff29d2a08ca16a401e9b9e93f117cf9
+Fetching: charset_normalizer-3.5.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+av-13.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 8388608/33122108 bytes
+certifi-2026.10.23-py3-none-any.whl: 135082/135082 bytes
+Complete: .cache/wheelhouse/certifi-2026.10.23-py3-none-any.whl sha256=e9b54de76e530bb6cf0ccd036787103acb58fd42ba930ea8bf948ddbaa2f61d1
+Fetching: click-8.5.1-py3-none-any.whl
+av-13.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 16777216/33122108 bytes
+av-13.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 25165824/33122108 bytes
+cchardet-2.1.7.tar.gz: 653617/653617 bytes
+Complete: .cache/wheelhouse/cchardet-2.1.7.tar.gz sha256=c428b6336545053c2589f6caf24ea32276c6664cb86db817e03a94c60afa0eaf
+Fetching: contourpy-1.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+av-13.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 33122108/33122108 bytes
+Complete: .cache/wheelhouse/av-13.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=1d568c4d7a36df52c0774d52e6d730148775ead16daed81c10dafc2569b5a38d
+Fetching: cycler-0.12.1-py3-none-any.whl
+charset_normalizer-3.5.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl: 271105/271105 bytes
+Complete: .cache/wheelhouse/charset_normalizer-3.5.2-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl sha256=8a893cc101149f80a653f82062ebc95b34525a2614382e1da5458fe7c6997249
+Fetching: Cython-0.29.37-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_24_x86_64.whl
+cycler-0.12.1-py3-none-any.whl: 8321/8321 bytes
+Complete: .cache/wheelhouse/cycler-0.12.1-py3-none-any.whl sha256=85cef7cff222d8644161529808465972e51340599459b8ac3ccbac5a854e0d30
+Fetching: darkdetect-0.7.1-py2.py3-none-any.whl
+click-8.5.1-py3-none-any.whl: 126163/126163 bytes
+Complete: .cache/wheelhouse/click-8.5.1-py3-none-any.whl sha256=8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37
+Fetching: easydict-1.13-py3-none-any.whl
+contourpy-1.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 325027/325027 bytes
+Complete: .cache/wheelhouse/contourpy-1.3.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=ad687a04bc802cbe8b9c399c07162a3c35e227e2daccf1668eb1f278cb698631
+Fetching: einops-0.8.2-py3-none-any.whl
+darkdetect-0.7.1-py2.py3-none-any.whl: 8199/8199 bytes
+Complete: .cache/wheelhouse/darkdetect-0.7.1-py2.py3-none-any.whl sha256=3efe69f8ecd5f1b7f4fbb0d1d93f656b0e493c45cc49222380ffe2a529cbc866
+Fetching: exceptiongroup-1.3.1-py3-none-any.whl
+easydict-1.13-py3-none-any.whl: 6804/6804 bytes
+Complete: .cache/wheelhouse/easydict-1.13-py3-none-any.whl sha256=6b787daf4dcaf6377b4ad9403a5cee5a86adbc0ca9a5bcf5410e9902002aeac2
+Fetching: fastapi-0.162.2-py3-none-any.whl
+einops-0.8.2-py3-none-any.whl: 65638/65638 bytes
+Complete: .cache/wheelhouse/einops-0.8.2-py3-none-any.whl sha256=54058201ac7087911181bfec4af6091bb59380360f069276601256a76af08193
+Fetching: ffmpy-1.0.0-py3-none-any.whl
+Cython-0.29.37-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_24_x86_64.whl: 1910402/1910402 bytes
+Complete: .cache/wheelhouse/Cython-0.29.37-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.manylinux_2_24_x86_64.whl sha256=12192ab269e7185720f2d2f8894587bf1da4276db1b9b869e4622a093f18cae6
+Cached: filelock-4.1.0-py3-none-any.whl
+Fetching: fonttools-4.65.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+exceptiongroup-1.3.1-py3-none-any.whl: 16740/16740 bytes
+Complete: .cache/wheelhouse/exceptiongroup-1.3.1-py3-none-any.whl sha256=a7a39a3bd276781e98394987d3a5701d0c4edffb633bb7a5144577f82c773598
+Cached: fsspec-2026.9.0-py3-none-any.whl
+Fetching: gdown-6.5.1-py3-none-any.whl
+ffmpy-1.0.0-py3-none-any.whl: 5614/5614 bytes
+Complete: .cache/wheelhouse/ffmpy-1.0.0-py3-none-any.whl sha256=5640e5f0fd03fb6236d0e119b16ccf6522db1c826fdf35dcb87087b60fd7504f
+Fetching: gitdb-4.0.12-py3-none-any.whl
+fastapi-0.162.2-py3-none-any.whl: 151671/151671 bytes
+Complete: .cache/wheelhouse/fastapi-0.162.2-py3-none-any.whl sha256=d0584f9662317e01140df94c64f4bed1d8b059fe35496e30c9c92f70e6e5ff15
+Fetching: gitpython-3.2.1-py3-none-any.whl
+gdown-6.5.1-py3-none-any.whl: 51285/51285 bytes
+Complete: .cache/wheelhouse/gdown-6.5.1-py3-none-any.whl sha256=e3acf0f8cbd4c09e7ffc3d6921d39d406f41fc15ca82fb494cc7fbb956ce1e15
+Fetching: gradio-3.50.2-py3-none-any.whl
+gitdb-4.0.12-py3-none-any.whl: 62794/62794 bytes
+Complete: .cache/wheelhouse/gitdb-4.0.12-py3-none-any.whl sha256=67073e15955400952c6565cc3e707c554a4eea2e428946f7a4c162fab9bd9bcf
+Fetching: gradio_client-0.6.1-py3-none-any.whl
+gitpython-3.2.1-py3-none-any.whl: 231548/231548 bytes
+Complete: .cache/wheelhouse/gitpython-3.2.1-py3-none-any.whl sha256=d66b0832aa8755c1a84892937282df0befb16c97e5a64aeebd68be9c5e323f53
+Fetching: grpcio-1.85.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+fonttools-4.65.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: 5253649/5253649 bytes
+Complete: .cache/wheelhouse/fonttools-4.65.0-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl sha256=fb53892b570f7f1f0055e75fc4de32673e32f749c4c8a606b63d5c436650e634
+Fetching: h11-0.16.0-py3-none-any.whl
+gradio-3.50.2-py3-none-any.whl: 3520982/20298198 bytes
+gradio-3.50.2-py3-none-any.whl: 11909590/20298198 bytes
+gradio-3.50.2-py3-none-any.whl: 20298198/20298198 bytes
+Complete: .cache/wheelhouse/gradio-3.50.2-py3-none-any.whl sha256=dffc070955225dbc3af0cf4ce93a169267485bb6972ee76ff7a0f31be77346a0
+Fetching: h5py-3.16.0-cp310-cp310-manylinux_2_28_x86_64.whl
+h11-0.16.0-py3-none-any.whl: 37515/37515 bytes
+Complete: .cache/wheelhouse/h11-0.16.0-py3-none-any.whl sha256=63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86
+Fetching: hatchling-1.27.0-py3-none-any.whl
+gradio_client-0.6.1-py3-none-any.whl: 299220/299220 bytes
+Complete: .cache/wheelhouse/gradio_client-0.6.1-py3-none-any.whl sha256=ee530fb3437f24943e51da70335909cc9b4f1e3e1ab1d219071b8ce9c1969777
+Fetching: hickle-5.0.3-py3-none-any.whl
+hatchling-1.27.0-py3-none-any.whl: 75794/75794 bytes
+Complete: .cache/wheelhouse/hatchling-1.27.0-py3-none-any.whl sha256=d3a2f3567c4f926ea39849cdf924c7e99e6686c9c8e288ae1037c8fa2a5d937b
+Fetching: httpcore-1.0.9-py3-none-any.whl
+grpcio-1.85.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: 7390349/7390349 bytes
+Complete: .cache/wheelhouse/grpcio-1.85.1-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl sha256=1f04e51dc65c82af420f6cd177ea76132a78c14dc7adc3044f549b419bc70487
+Fetching: httpx-0.28.1-py3-none-any.whl
+h5py-3.16.0-cp310-cp310-manylinux_2_28_x86_64.whl: 5065352/5065352 bytes
+Complete: .cache/wheelhouse/h5py-3.16.0-cp310-cp310-manylinux_2_28_x86_64.whl sha256=8975273c2c5921c25700193b408e28d6bdd0111c37468b2d4e25dcec4cd1d84d
+Fetching: huggingface_hub-0.25.2-py3-none-any.whl
+hickle-5.0.3-py3-none-any.whl: 107970/107970 bytes
+Complete: .cache/wheelhouse/hickle-5.0.3-py3-none-any.whl sha256=3b87613de35e644d94541b8c79ffced5e62332e001b4f62c53ff11bd3fa87dad
+Cached: hydra_core-1.3.2-py3-none-any.whl
+Fetching: idna-3.20-py3-none-any.whl
+httpcore-1.0.9-py3-none-any.whl: 78784/78784 bytes
+Complete: .cache/wheelhouse/httpcore-1.0.9-py3-none-any.whl sha256=2d400746a40668fc9dec9810239072b40b4484b640a8c38fd654a024c7a1bf55
+Fetching: importlib_resources-6.5.2-py3-none-any.whl
+httpx-0.28.1-py3-none-any.whl: 73517/73517 bytes
+Complete: .cache/wheelhouse/httpx-0.28.1-py3-none-any.whl sha256=d909fcccc110f8c7faf814ca82a9a4d816bc5a6dbfea25d6591d6985b8ba59ad
+Cached: jinja2-3.1.6-py3-none-any.whl
+Fetching: jsonschema-4.26.0-py3-none-any.whl
+idna-3.20-py3-none-any.whl: 69583/69583 bytes
+Complete: .cache/wheelhouse/idna-3.20-py3-none-any.whl sha256=ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c
+Fetching: jsonschema_specifications-2025.9.1-py3-none-any.whl
+huggingface_hub-0.25.2-py3-none-any.whl: 436575/436575 bytes
+Complete: .cache/wheelhouse/huggingface_hub-0.25.2-py3-none-any.whl sha256=1897caf88ce7f97fe0110603d8f66ac264e3ba6accdf30cd66cc0fed5282ad25
+Fetching: kiwisolver-1.5.1-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl
+importlib_resources-6.5.2-py3-none-any.whl: 37461/37461 bytes
+Complete: .cache/wheelhouse/importlib_resources-6.5.2-py3-none-any.whl sha256=789cfdc3ed28c78b67a06acb8126751ced69a3d5f79c095a98298cd8a760ccec
+Fetching: markdown-3.10.3-py3-none-any.whl
+jsonschema-4.26.0-py3-none-any.whl: 90630/90630 bytes
+Complete: .cache/wheelhouse/jsonschema-4.26.0-py3-none-any.whl sha256=d489f15263b8d200f8387e64b4c3a75f06629559fb73deb8fdfb525f2dab50ce
+Fetching: MarkupSafe-2.1.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+jsonschema_specifications-2025.9.1-py3-none-any.whl: 18437/18437 bytes
+Complete: .cache/wheelhouse/jsonschema_specifications-2025.9.1-py3-none-any.whl sha256=98802fee3a11ee76ecaca44429fda8a41bff98b00a0f2838151b113f210cc6fe
+Fetching: matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+kiwisolver-1.5.1-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl: 1628782/1628782 bytes
+Complete: .cache/wheelhouse/kiwisolver-1.5.1-cp310-cp310-manylinux_2_12_x86_64.manylinux2010_x86_64.whl sha256=e05c2f7925f1d88778e53cb44f14e0223204a3bdd09a41664750363acfb1f2ef
+Cached: mpmath-1.3.0-py3-none-any.whl
+Fetching: narwhals-2.28.0-py3-none-any.whl
+MarkupSafe-2.1.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 25818/25818 bytes
+markdown-3.10.3-py3-none-any.whl: 110757/110757 bytes
+Complete: .cache/wheelhouse/MarkupSafe-2.1.5-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=2174c595a0d73a3080ca3257b40096db99799265e1c27cc5a610743acd86d62f
+Fetching: netifaces-0.11.0.tar.gz
+Complete: .cache/wheelhouse/markdown-3.10.3-py3-none-any.whl sha256=fa6c92a00a4a3c98b22728c64a935ae1928250ae65058a6ded814d2cc29a4cea
+Cached: networkx-3.4.2-py3-none-any.whl
+Cached: numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: 380781/8769389 bytes
+Cached: nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: 8769389/8769389 bytes
+Complete: .cache/wheelhouse/matplotlib-3.10.9-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl sha256=1aa972116abb4c9d201bf245620b433726cb6856f3bef6a78f776a00f5c92d37
+Cached: nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl
+Cached: nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Cached: omegaconf-2.3.1-py3-none-any.whl
+Cached: nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+Fetching: opentelemetry_api-1.45.2-py3-none-any.whl
+Cached: opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Fetching: orjson-3.13.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+netifaces-0.11.0.tar.gz: 30106/30106 bytes
+Complete: .cache/wheelhouse/netifaces-0.11.0.tar.gz sha256=043a79146eb2907edf439899f262b3dfe41717d34124298ed281139a8b93ca32
+Cached: packaging-24.2-py3-none-any.whl
+Fetching: pandas-2.3.3-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl
+narwhals-2.28.0-py3-none-any.whl: 490591/490591 bytes
+Complete: .cache/wheelhouse/narwhals-2.28.0-py3-none-any.whl sha256=1f69d6385ec30e2fa6e1fdeb37c562ecabd0f713f6f3e3b58a668c5c9df9567f
+Fetching: pathspec-1.1.1-py3-none-any.whl
+opentelemetry_api-1.45.2-py3-none-any.whl: 60335/60335 bytes
+Complete: .cache/wheelhouse/opentelemetry_api-1.45.2-py3-none-any.whl sha256=2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34
+Cached: pillow-10.4.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Cached: pip-24.3.1-py3-none-any.whl
+Fetching: pluggy-1.7.0-py3-none-any.whl
+orjson-3.13.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 130727/130727 bytes
+Complete: .cache/wheelhouse/orjson-3.13.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=93c70a5e22bbbbdeafc7b273441e8452a196041d67fd4d9a9c450c66370a8486
+Fetching: protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl
+pathspec-1.1.1-py3-none-any.whl: 57328/57328 bytes
+Complete: .cache/wheelhouse/pathspec-1.1.1-py3-none-any.whl sha256=a00ce642f577bf7f473932318056212bc4f8bfdf53128c78bbd5af0b9b20b189
+Fetching: pycocotools-2.0.11-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+pluggy-1.7.0-py3-none-any.whl: 27082/27082 bytes
+Complete: .cache/wheelhouse/pluggy-1.7.0-py3-none-any.whl sha256=7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec
+Fetching: pydantic-2.14.3-py3-none-any.whl
+protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl: 343223/343223 bytes
+Complete: .cache/wheelhouse/protobuf-7.36.2-cp310-abi3-manylinux2014_x86_64.whl sha256=89f23aa53c24553a2416fd4fd1ec06f74fa42b14b546d8883128813f775bbfd2
+Fetching: pydantic_core-2.50.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+pycocotools-2.0.11-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl: 472455/472455 bytes
+Complete: .cache/wheelhouse/pycocotools-2.0.11-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl sha256=e40a3a898c6e5340b8d70cf7984868b9bff8c3d80187de9a3b661d504d665978
+Fetching: pydub-0.25.1-py2.py3-none-any.whl
+pandas-2.3.3-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl: 8388608/12769373 bytes
+pandas-2.3.3-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl: 12769373/12769373 bytes
+Complete: .cache/wheelhouse/pandas-2.3.3-cp310-cp310-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl sha256=dd7478f1463441ae4ca7308a70e90b33470fa593429f9d4c578dd00d1fa78838
+Fetching: pyparsing-3.3.3-py3-none-any.whl
+pydub-0.25.1-py2.py3-none-any.whl: 32327/32327 bytes
+Complete: .cache/wheelhouse/pydub-0.25.1-py2.py3-none-any.whl sha256=65617e33033874b59d87db603aa1ed450633288aefead953b30bded59cb599a6
+Fetching: pyqtdarktheme-2.1.0-py3-none-any.whl
+pydantic-2.14.3-py3-none-any.whl: 494071/494071 bytes
+Complete: .cache/wheelhouse/pydantic-2.14.3-py3-none-any.whl sha256=3f7b347782ab7e4cf4c798496ae3a82787d9f21ec12676a9c564355eeef8daa8
+Fetching: PySide6-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl
+pyparsing-3.3.3-py3-none-any.whl: 126420/126420 bytes
+Complete: .cache/wheelhouse/pyparsing-3.3.3-py3-none-any.whl sha256=ece8c00a69cf01b45d0b1dedabb469c90d8caf996d4fda40f147627a122849a4
+Fetching: PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl
+pydantic_core-2.50.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl: 2257210/2257210 bytes
+Complete: .cache/wheelhouse/pydantic_core-2.50.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.whl sha256=ed9c0b6f236648dbf30d57e9f57e1f74878caafa04833a19f529b5ba5164b7a8
+Fetching: PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl
+pyqtdarktheme-2.1.0-py3-none-any.whl: 54242/54242 bytes
+Complete: .cache/wheelhouse/pyqtdarktheme-2.1.0-py3-none-any.whl sha256=8739d99502230fbaca42551ea033c9ae31c81c4ebfec2f1ffde38f32a18bea7a
+Fetching: PySocks-1.7.1-py3-none-any.whl
+PySide6-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 532727/532727 bytes
+Complete: .cache/wheelhouse/PySide6-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl sha256=a21480cc746358f70768975fcc452322f03b3c3622625bfb1743b40ce4e24beb
+Fetching: python_dateutil-3.0.0-py2.py3-none-any.whl
+PySocks-1.7.1-py3-none-any.whl: 16725/16725 bytes
+Complete: .cache/wheelhouse/PySocks-1.7.1-py3-none-any.whl sha256=2725bd0a9925919b9b51739eea5f9e2bae91e83288108a9ad338b2e3a4435ee5
+Fetching: python_multipart-0.0.32-py3-none-any.whl
+python_multipart-0.0.32-py3-none-any.whl: 30042/30042 bytes
+Complete: .cache/wheelhouse/python_multipart-0.0.32-py3-none-any.whl sha256=ff6d3f776f16878c894e52e107296ffc890e913c611b1a4ec6c44e2821fe2e23
+Fetching: pytz-2026.6-py2.py3-none-any.whl
+python_dateutil-3.0.0-py2.py3-none-any.whl: 94659/94659 bytes
+Complete: .cache/wheelhouse/python_dateutil-3.0.0-py2.py3-none-any.whl sha256=3c79630202e4152c6add678446984236efe4f57e84d8e892aab0637bab82e9fd
+Cached: pyyaml-6.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+Fetching: referencing-0.37.0-py3-none-any.whl
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 8388608/138279265 bytes
+referencing-0.37.0-py3-none-any.whl: 26766/26766 bytes
+Complete: .cache/wheelhouse/referencing-0.37.0-py3-none-any.whl sha256=381329a9f99628c9069361716891d34ad94af76e461dcb0335825aecc7692231
+Fetching: requests-2.34.2-py3-none-any.whl
+pytz-2026.6-py2.py3-none-any.whl: 506321/506321 bytes
+Complete: .cache/wheelhouse/pytz-2026.6-py2.py3-none-any.whl sha256=7fed3fee8fd6bd4a2b7b75a8d56021d0624127bf69bd5691f115db929ac570b3
+Fetching: rpds_py-0.30.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 12450145/138279265 bytes
+requests-2.34.2-py3-none-any.whl: 73075/73075 bytes
+Complete: .cache/wheelhouse/requests-2.34.2-py3-none-any.whl sha256=2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0
+Fetching: scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+rpds_py-0.30.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 390522/390522 bytes
+Complete: .cache/wheelhouse/rpds_py-0.30.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=0c0e95f6819a19965ff420f65578bacb0b00f251fefe2c8b23347c37174271f3
+Fetching: semantic_version-2.10.0-py2.py3-none-any.whl
+semantic_version-2.10.0-py2.py3-none-any.whl: 15552/15552 bytes
+Complete: .cache/wheelhouse/semantic_version-2.10.0-py2.py3-none-any.whl sha256=de78a3b8e0feda74cabc54aab2da702113e33ac9d9eb9d2389bcf1f58b7d9177
+Cached: setuptools-75.6.0-py3-none-any.whl
+Fetching: shiboken6-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl
+shiboken6-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 189890/189890 bytes
+Complete: .cache/wheelhouse/shiboken6-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl sha256=f0852e5781de78be5b13c140ec4c7fb9734e2aaf2986eb2d6a224363e03efccc
+Fetching: six-1.17.0-py2.py3-none-any.whl
+six-1.17.0-py2.py3-none-any.whl: 11050/11050 bytes
+Complete: .cache/wheelhouse/six-1.17.0-py2.py3-none-any.whl sha256=4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274
+Fetching: smmap-5.0.3-py3-none-any.whl
+smmap-5.0.3-py3-none-any.whl: 24390/24390 bytes
+Complete: .cache/wheelhouse/smmap-5.0.3-py3-none-any.whl sha256=c106e05d5a61449cf6ba9a1e650227ecfb141590d2a98412103ff35d89fc7b2f
+Fetching: soupsieve-2.10-py3-none-any.whl
+soupsieve-2.10-py3-none-any.whl: 38019/38019 bytes
+Complete: .cache/wheelhouse/soupsieve-2.10-py3-none-any.whl sha256=8596eb8967d744174820280fa62b4542a2e955bfaccca73ed8a13c6eb8e9b502
+Fetching: starlette-1.7.0-py3-none-any.whl
+starlette-1.7.0-py3-none-any.whl: 78980/78980 bytes
+Complete: .cache/wheelhouse/starlette-1.7.0-py3-none-any.whl sha256=67f8e99895493dd2911a03f11314af6ceebeae4e704bb9f43dfc6a9db151c93e
+Cached: sympy-1.13.1-py3-none-any.whl
+Fetching: tensorboard-2.21.0-py3-none-any.whl
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 20838753/138279265 bytes
+tensorboard-2.21.0-py3-none-any.whl: 5516204/5516204 bytes
+Complete: .cache/wheelhouse/tensorboard-2.21.0-py3-none-any.whl sha256=7279316dcb6bd5bc391d623dea841531299cde1887310e8133bc34a996d32255
+Fetching: tensorboard_data_server-0.7.2-py3-none-any.whl
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 29227361/138279265 bytes
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 37615969/138279265 bytes
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 46004577/138279265 bytes
+PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 8388608/90396416 bytes
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 54393185/138279265 bytes
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 62781793/138279265 bytes
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 71170401/138279265 bytes
+tensorboard_data_server-0.7.2-py3-none-any.whl: 2356/2356 bytes
+Complete: .cache/wheelhouse/tensorboard_data_server-0.7.2-py3-none-any.whl sha256=7e0610d205889588983836ec05dc098e80f97b7e7bbff7e994ebb78f578d0ddb
+FAILED: thinplate: No distributable artifact for thinplate
+Fetching: tomli-2.5.0-py3-none-any.whl
+PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 16777216/90396416 bytes
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 79559009/138279265 bytes
+PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 25165824/90396416 bytes
+tomli-2.5.0-py3-none-any.whl: 14765/14765 bytes
+Complete: .cache/wheelhouse/tomli-2.5.0-py3-none-any.whl sha256=32a7b79ac57a2e83670ce329ccf675798bc5a2094783a63676866b70503f2e2b
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 87947617/138279265 bytes
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 96336225/138279265 bytes
+Cached: torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl
+Cached: torchvision-0.20.1+cu124-cp310-cp310-linux_x86_64.whl
+Cached: tqdm-4.70.1-py3-none-any.whl
+Cached: triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Fetching: trove_classifiers-2026.9.21.13-py3-none-any.whl
+PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 33554432/90396416 bytes
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 104724833/138279265 bytes
+PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 41943040/90396416 bytes
+PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 50331648/90396416 bytes
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 113113441/138279265 bytes
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 121502049/138279265 bytes
+PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 58720256/90396416 bytes
+trove_classifiers-2026.9.21.13-py3-none-any.whl: 14232/14232 bytes
+Complete: .cache/wheelhouse/trove_classifiers-2026.9.21.13-py3-none-any.whl sha256=8b1ff4f9c191b1040b71c37f1e445ab99732911e3cd91de52838453a854d7a17
+Cached: typing_extensions-4.16.0-py3-none-any.whl
+Fetching: typing_inspection-0.4.5-py3-none-any.whl
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 129890657/138279265 bytes
+PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 138279265/138279265 bytes
+PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 67108864/90396416 bytes
+PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 75497472/90396416 bytes
+PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 83886080/90396416 bytes
+Complete: .cache/wheelhouse/PySide6_Addons-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl sha256=bde1eb03dbffd089b50cd445847aaecaf4056cea84c49ea592d00f84f247251e
+Fetching: tzdata-2026.6-py2.py3-none-any.whl
+PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl: 90396416/90396416 bytes
+Complete: .cache/wheelhouse/PySide6_Essentials-6.7.3-cp39-abi3-manylinux_2_28_x86_64.whl sha256=cda6fd26aead48f32e57f044d18aa75dc39265b49d7957f515ce7ac3989e7029
+Fetching: urllib3-2.8.0-py3-none-any.whl
+typing_inspection-0.4.5-py3-none-any.whl: 14874/14874 bytes
+Complete: .cache/wheelhouse/typing_inspection-0.4.5-py3-none-any.whl sha256=bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39
+Fetching: uvicorn-0.54.0-py3-none-any.whl
+urllib3-2.8.0-py3-none-any.whl: 135717/135717 bytes
+tzdata-2026.6-py2.py3-none-any.whl: 348210/348210 bytes
+uvicorn-0.54.0-py3-none-any.whl: 87427/87427 bytes
+Complete: .cache/wheelhouse/urllib3-2.8.0-py3-none-any.whl sha256=0cf3cae568d36aa9576b28dfb35f11328f1cb974ca7647d9475ebb86c75ac6e3
+Fetching: websockets-11.0.3-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+Complete: .cache/wheelhouse/uvicorn-0.54.0-py3-none-any.whl sha256=505bdb0f318731d45f1f712071fc781a8981f6847a31c902c9f5e652d4f67faf
+Complete: .cache/wheelhouse/tzdata-2026.6-py2.py3-none-any.whl sha256=0a10eec6e13ef16b627fabed9a5f2ba61a62b1c67f327305f4e7e412a70b4aec
+Fetching: werkzeug-3.1.9-py3-none-any.whl
+Cached: wheel-0.45.1-py3-none-any.whl
+websockets-11.0.3-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 129938/129938 bytes
+Complete: .cache/wheelhouse/websockets-11.0.3-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=bceab846bac555aff6427d060f2fcfff71042dba6f5fca7dc4f75cac815e57ca
+werkzeug-3.1.9-py3-none-any.whl: 228700/228700 bytes
+Complete: .cache/wheelhouse/werkzeug-3.1.9-py3-none-any.whl sha256=6392e50c78460ba618e5b21f08a71f59c99ce99cdc6cf6e3dd7e6ccca8754fab
+scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 8388608/37662964 bytes
+scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 16777216/37662964 bytes
+scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 25165824/37662964 bytes
+scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 29274356/37662964 bytes
+scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 37662964/37662964 bytes
+Complete: .cache/wheelhouse/scipy-1.15.3-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=9e2abc762b0811e09a0d3258abee2d98e0c703eee49464ce0069590846f31d40
+Traceback (most recent call last):
+  File "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/scripts/download_locked_artifacts.py", line 68, in <module>
+    materialize(args.lock, args.destination)
+  File "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/scripts/download_locked_artifacts.py", line 60, in materialize
+    raise RuntimeError("\n".join(errors))
+RuntimeError: thinplate: No distributable artifact for thinplate

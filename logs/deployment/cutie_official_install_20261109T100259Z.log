@@ -1,0 +1,7 @@
+Using Python 3.10.12 environment at: .envs/cutie
+Resolved 1 package in 1ms
+   Building cutie @ file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie
+      Built cutie @ file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie
+Prepared 1 package in 131ms
+Installed 1 package in 0.68ms
+ + cutie==1.0.0 (from file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/cutie)

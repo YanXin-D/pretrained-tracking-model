@@ -1,0 +1,4 @@
+INPUT 2_lesion1: 18 frames 768x576
+START xmem on GPU 1
+END xmem exit=1 process_wall=1.581s log=/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/logs/inference/20261111T085007Z-8889cd/xmem.log
+RUN 20261111T085007Z-8889cd status=failed wall=1.718s

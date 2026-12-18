@@ -1,0 +1,26 @@
+[
+  {
+    "name": "cuda-nvcc",
+    "version": "12.4.131",
+    "url": "https://conda.anaconda.org/nvidia/linux-64/cuda-nvcc-12.4.131-0.tar.bz2",
+    "sha256": "8342cc8ca1d82923bf46ee42f6f61e53b7b0f16cc5189573259ab9a655b78997"
+  },
+  {
+    "name": "cuda-cudart-dev",
+    "version": "12.4.127",
+    "url": "https://conda.anaconda.org/nvidia/linux-64/cuda-cudart-dev-12.4.127-0.tar.bz2",
+    "sha256": "1cd8b5e46d89bef1c618fc58e7540dd113eee2e5d409554795d808b4fe6e2e2c"
+  },
+  {
+    "name": "cuda-cccl",
+    "version": "12.4.127",
+    "url": "https://conda.anaconda.org/nvidia/linux-64/cuda-cccl-12.4.127-0.tar.bz2",
+    "sha256": "0818bede93df28b2ab7993b591f73f6e00a680145011a4a4ad8c3fb10f0c9df2"
+  },
+  {
+    "name": "cuda-cudart",
+    "version": "12.4.127",
+    "url": "https://conda.anaconda.org/nvidia/linux-64/cuda-cudart-12.4.127-0.tar.bz2",
+    "sha256": "5b229895b7684dfe8f923742036e15ebf9a6a0d304aa32e3792c12931a94c82b"
+  }
+]

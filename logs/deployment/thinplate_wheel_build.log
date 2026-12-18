@@ -1,0 +1,9 @@
+Processing ./.tools/sources/thinplate
+  Preparing metadata (setup.py): started
+  Preparing metadata (setup.py): finished with status 'done'
+Building wheels for collected packages: thinplate
+  Building wheel for thinplate (setup.py): started
+  Building wheel for thinplate (setup.py): finished with status 'done'
+  Created wheel for thinplate: filename=thinplate-1.0.0-py3-none-any.whl size=6699 sha256=78cc1ba234d6a477c16d4a1521181793d071efa9314479de291fde20d8f215ac
+  Stored in directory: /tmp/pip-ephem-wheel-cache-t3f2o07r/wheels/4b/7e/b0/55059c9913af20cf32f8eee66d1979ce3f6ff7f8dcc05a2d66
+Successfully built thinplate

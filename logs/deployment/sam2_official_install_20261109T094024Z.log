@@ -1,0 +1,7 @@
+Using Python 3.10.12 environment at: .envs/sam2
+Resolved 1 package in 2.58s
+   Building sam-2 @ file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/sam2
+      Built sam-2 @ file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/sam2
+Prepared 1 package in 54.16s
+Installed 1 package in 0.68ms
+ + sam-2==1.0 (from file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/sam2)

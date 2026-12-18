@@ -1,0 +1,342 @@
+Fetching: antlr4-python3-runtime-4.9.3.tar.gz
+Fetching: filelock-4.1.0-py3-none-any.whl
+Fetching: fsspec-2026.9.0-py3-none-any.whl
+Fetching: hydra_core-1.3.2-py3-none-any.whl
+antlr4-python3-runtime-4.9.3.tar.gz: 117034/117034 bytes
+Complete: .cache/wheelhouse/antlr4-python3-runtime-4.9.3.tar.gz sha256=f224469b4168294902bb1efa80a8bf7855f24c99aef99cbefc1bcd3cce77881b
+Fetching: iopath-0.1.10.tar.gz
+fsspec-2026.9.0-py3-none-any.whl: 221738/221738 bytes
+Complete: .cache/wheelhouse/fsspec-2026.9.0-py3-none-any.whl sha256=8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f
+Fetching: jinja2-3.1.6-py3-none-any.whl
+filelock-4.1.0-py3-none-any.whl: 133003/133003 bytes
+Complete: .cache/wheelhouse/filelock-4.1.0-py3-none-any.whl sha256=2ce9818e3e2d8f284c1a964414447ef148d42a5fd5e2a477a7118e574b293ec1
+Fetching: markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+hydra_core-1.3.2-py3-none-any.whl: 154547/154547 bytes
+Complete: .cache/wheelhouse/hydra_core-1.3.2-py3-none-any.whl sha256=fa0238a9e31df3373b35b0bfb672c34cc92718d21f81311d8996a16de1141d8b
+Fetching: mpmath-1.3.0-py3-none-any.whl
+iopath-0.1.10.tar.gz: 42226/42226 bytes
+Complete: .cache/wheelhouse/iopath-0.1.10.tar.gz sha256=3311c16a4d9137223e20f141655759933e1eda24f8bff166af834af3c645ef01
+Fetching: networkx-3.4.2-py3-none-any.whl
+markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl: 20712/20712 bytes
+Complete: .cache/wheelhouse/markupsafe-3.0.4-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl sha256=d1aca03ede943eb80ab3d63bb082c84b7aab85ea83bd0fd0c200260945fb49d9
+Fetching: ninja-1.11.1.3-py3-none-manylinux_2_12_x86_64.manylinux2010_x86_64.whl
+jinja2-3.1.6-py3-none-any.whl: 134899/134899 bytes
+Complete: .cache/wheelhouse/jinja2-3.1.6-py3-none-any.whl sha256=85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67
+Fetching: numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+mpmath-1.3.0-py3-none-any.whl: 536198/536198 bytes
+Complete: .cache/wheelhouse/mpmath-1.3.0-py3-none-any.whl sha256=a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c
+Fetching: nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl
+ninja-1.11.1.3-py3-none-manylinux_2_12_x86_64.manylinux2010_x86_64.whl: 422884/422884 bytes
+Complete: .cache/wheelhouse/ninja-1.11.1.3-py3-none-manylinux_2_12_x86_64.manylinux2010_x86_64.whl sha256=a27e78ca71316c8654965ee94b286a98c83877bfebe2607db96897bbfe458af0
+Fetching: nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 1463673/18240889 bytes
+networkx-3.4.2-py3-none-any.whl: 1723263/1723263 bytes
+Complete: .cache/wheelhouse/networkx-3.4.2-py3-none-any.whl sha256=df5d4365b724cf81b8c6a7312509d0c22386097011ad1abe274afd5e9d3bbc5f
+Fetching: nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 8388608/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 16777216/363438805 bytes
+numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 9852281/18240889 bytes
+nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: 5425349/13813957 bytes
+nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: 13813957/13813957 bytes
+Complete: .cache/wheelhouse/nvidia_cuda_cupti_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl sha256=9dec60f5ac126f7bb551c055072b69d85392b13311fcc1bcda2202d172df30fb
+Fetching: nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: 7863090/24640306 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 25165824/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 33554432/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 41943040/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 50331648/363438805 bytes
+nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: 883737/883737 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 58720256/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 67108864/363438805 bytes
+Complete: .cache/wheelhouse/nvidia_cuda_runtime_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl sha256=64403288fa2136ee8e467cdc9c9427e0434110899d07c779f25b5c068934faa5
+Fetching: nvidia_cudnn_cu12-9.1.0.70-py3-none-manylinux2014_x86_64.whl
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 75497472/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 83886080/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 92274688/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 100663296/363438805 bytes
+numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 18240889/18240889 bytes
+Complete: .cache/wheelhouse/numpy-1.26.4-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=ffa75af20b44f8dba823498024771d5ac50620e6915abac414251bd971b4529f
+Fetching: nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 109051904/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 117440512/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 125829120/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 134217728/363438805 bytes
+nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: 16251698/24640306 bytes
+nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: 24640306/24640306 bytes
+Complete: .cache/wheelhouse/nvidia_cuda_nvrtc_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl sha256=a178759ebb095827bd30ef56598ec182b85547f1508941a3d560eb7ea1fbf338
+Fetching: nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 142606336/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 150994944/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 159383552/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 167772160/363438805 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 8388608/211459117 bytes
+nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl: 8388608/56305206 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 176160768/363438805 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 16777216/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 25165824/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 33554432/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 41943040/211459117 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 184549376/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 192937984/363438805 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 50331648/211459117 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 201326592/363438805 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 58720256/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 67108864/211459117 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 209715200/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 218103808/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 226492416/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 234881024/363438805 bytes
+nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl: 16777216/56305206 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 243269632/363438805 bytes
+nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl: 25165824/56305206 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 251658240/363438805 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 75497472/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 83886080/211459117 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 260046848/363438805 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 92274688/211459117 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 268435456/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 276824064/363438805 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 100663296/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 109051904/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 117440512/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 125829120/211459117 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 285212672/363438805 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 127573037/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 135961645/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 144350253/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 152738861/211459117 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 293601280/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 301989888/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 304718549/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 313107157/363438805 bytes
+nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl: 33554432/56305206 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 161127469/211459117 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 321495765/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 329884373/363438805 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 338272981/363438805 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 169516077/211459117 bytes
+nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl: 41943040/56305206 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 177904685/211459117 bytes
+nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl: 47916598/56305206 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 186293293/211459117 bytes
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 346661589/363438805 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 194681901/211459117 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 203070509/211459117 bytes
+nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl: 56305206/56305206 bytes
+Complete: .cache/wheelhouse/nvidia_curand_cu12-10.3.5.147-py3-none-manylinux2014_x86_64.whl sha256=a88f583d4e0bb643c49743469964103aa59f7f708d862c3ddb0fc07f851e3b8b
+Fetching: nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 355050197/363438805 bytes
+nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl: 211459117/211459117 bytes
+Complete: .cache/wheelhouse/nvidia_cufft_cu12-11.2.1.3-py3-none-manylinux2014_x86_64.whl sha256=f083fc24912aa410be21fa16d157fed2055dab1cc4b6934a0e03cba69eb242b9
+Fetching: nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl
+nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl: 363438805/363438805 bytes
+Complete: .cache/wheelhouse/nvidia_cublas_cu12-12.4.5.8-py3-none-manylinux2014_x86_64.whl sha256=2fc8da60df463fdefa81e323eef2e36489e1c94335b5358bcb38360adf75ac9b
+Fetching: nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl
+Fetching: nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+FAILED: nvidia-cudnn-cu12: Chunk 16777216 failed: RuntimeError: Remote checkpoint changed during download
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 2106937/127936057 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 8388608/188654414 bytes
+nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: 4289594/21066810 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 8388608/207454763 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 16777216/188654414 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 10495545/127936057 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 25165824/188654414 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 33554432/188654414 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 41943040/188654414 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 50331648/188654414 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 16777216/207454763 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 58720256/188654414 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 18884153/127936057 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 67108864/188654414 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 27272761/127936057 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 75497472/188654414 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 35661369/127936057 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 25165824/207454763 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 44049977/127936057 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 52438585/127936057 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 33554432/207454763 bytes
+nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: 12678202/21066810 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 60827193/127936057 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 69215801/127936057 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 41943040/207454763 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 50331648/207454763 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 77604409/127936057 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 58720256/207454763 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 67108864/207454763 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 85993017/127936057 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 94381625/127936057 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 102770233/127936057 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 75497472/207454763 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 111158841/127936057 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 83886080/207454763 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 119547449/127936057 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 92274688/207454763 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 83886080/188654414 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 100663296/207454763 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 92274688/188654414 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 109051904/207454763 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 117440512/207454763 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 100663296/188654414 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 109051904/188654414 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 117440512/188654414 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 125829120/188654414 bytes
+nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl: 127936057/127936057 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 125829120/207454763 bytes
+Complete: .cache/wheelhouse/nvidia_cusolver_cu12-11.6.1.9-py3-none-manylinux2014_x86_64.whl sha256=19e33fa442bcfd085b3086c4ebf7e8debc07cfe01e11513cc6d332fd918ac260
+Fetching: nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl
+nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: 21066810/21066810 bytes
+Complete: .cache/wheelhouse/nvidia_nvjitlink_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl sha256=06b3b9b25bf3f8af351d664978ca26a16d2c5127dbd53c0497e28d1fb9611d57
+Fetching: omegaconf-2.3.1-py3-none-any.whl
+nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl: 99144/99144 bytes
+Complete: .cache/wheelhouse/nvidia_nvtx_cu12-12.4.127-py3-none-manylinux2014_x86_64.whl sha256=781e950d9b9f60d8241ccea575b32f5105a5baf4c2351cab5256a24869f12a1a
+Fetching: opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 134217728/207454763 bytes
+omegaconf-2.3.1-py3-none-any.whl: 79502/79502 bytes
+Complete: .cache/wheelhouse/omegaconf-2.3.1-py3-none-any.whl sha256=3d701d14e9a8828f1edd28bb70b725908b34277cdd72cf7d6a83f94dadc6b6a0
+Fetching: packaging-24.2-py3-none-any.whl
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 134217728/188654414 bytes
+packaging-24.2-py3-none-any.whl: 65451/65451 bytes
+Complete: .cache/wheelhouse/packaging-24.2-py3-none-any.whl sha256=09abb1bccd265c01f4a3aa3f7a7db064b36514d2cba19a2f694fe6150451a759
+Fetching: pillow-10.4.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 142606336/188654414 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 146711374/188654414 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 142606336/207454763 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 150994944/207454763 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 155099982/188654414 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 163488590/188654414 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 159383552/207454763 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 165511723/207454763 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 171877198/188654414 bytes
+pillow-10.4.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 4444808/4444808 bytes
+Complete: .cache/wheelhouse/pillow-10.4.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=e4d49b85c4348ea0b31ea63bc75a9f3857869174e2bf17e7aba02945cd218e6f
+Fetching: portalocker-4.4.2-py3-none-any.whl
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 180265806/188654414 bytes
+portalocker-4.4.2-py3-none-any.whl: 129702/129702 bytes
+Complete: .cache/wheelhouse/portalocker-4.4.2-py3-none-any.whl sha256=e661b91af34fc1806740f8e0e42990fe55cd85cbae55675ac48a400a9656a51b
+Fetching: pyyaml-6.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 173900331/207454763 bytes
+nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl: 188654414/188654414 bytes
+pyyaml-6.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl: 770293/770293 bytes
+Complete: .cache/wheelhouse/pyyaml-6.0.3-cp310-cp310-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl sha256=9c7708761fccb9397fe64bbc0395abcae8c4bf7b0eac081e12b809bf47700d0b
+Fetching: setuptools-75.6.0-py3-none-any.whl
+Complete: .cache/wheelhouse/nvidia_nccl_cu12-2.21.5-py3-none-manylinux2014_x86_64.whl sha256=8579076d30a8c24988834445f8d633c697d42397e92ffc3f63fa26766d25e0a0
+Fetching: sympy-1.13.1-py3-none-any.whl
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 182288939/207454763 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 190677547/207454763 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 199066155/207454763 bytes
+nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl: 207454763/207454763 bytes
+Complete: .cache/wheelhouse/nvidia_cusparse_cu12-12.3.1.170-py3-none-manylinux2014_x86_64.whl sha256=ea4f11a2904e2a8dc4b1833cc1b5181cde564edd0d5cd33e3c168eff2d1863f1
+Fetching: torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl
+opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 8388608/62548253 bytes
+setuptools-75.6.0-py3-none-any.whl: 1224032/1224032 bytes
+Complete: .cache/wheelhouse/setuptools-75.6.0-py3-none-any.whl sha256=ce74b49e8f7110f9bf04883b730f4765b774ef3ef28f722cce7c273d253aaf7d
+Fetching: torchvision-0.20.1+cu124-cp310-cp310-linux_x86_64.whl
+FAILED: torchvision: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1007)>
+Fetching: tqdm-4.70.1-py3-none-any.whl
+tqdm-4.70.1-py3-none-any.whl: 80199/80199 bytes
+Complete: .cache/wheelhouse/tqdm-4.70.1-py3-none-any.whl sha256=c293e525e6fef9c20e8728fd4612df02a0aa31bb5fe91ecd93e123b1b7bffa73
+Fetching: triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl
+opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 16777216/62548253 bytes
+opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 25165824/62548253 bytes
+opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 33554432/62548253 bytes
+sympy-1.13.1-py3-none-any.whl: 6189177/6189177 bytes
+Complete: .cache/wheelhouse/sympy-1.13.1-py3-none-any.whl sha256=db36cdc64bf61b9b24578b6f7bab1ecdd2452cf008f34faa33776680c26d66f8
+Fetching: typing_extensions-4.16.0-py3-none-any.whl
+typing_extensions-4.16.0-py3-none-any.whl: 45571/45571 bytes
+Complete: .cache/wheelhouse/typing_extensions-4.16.0-py3-none-any.whl sha256=481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8
+Fetching: wheel-0.45.1-py3-none-any.whl
+wheel-0.45.1-py3-none-any.whl: 72494/72494 bytes
+Complete: .cache/wheelhouse/wheel-0.45.1-py3-none-any.whl sha256=708e7481cc80179af0e556bbf0cc00b8444c7321e2700b8d8580231d13017248
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 8388608/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 8388608/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 16777216/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 16777216/209460013 bytes
+opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 37382429/62548253 bytes
+opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 45771037/62548253 bytes
+opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 54159645/62548253 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 25165824/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 25165824/209460013 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 33554432/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 33554432/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 41943040/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 41943040/209460013 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 50331648/209460013 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 58720256/209460013 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 67108864/209460013 bytes
+opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 62548253/62548253 bytes
+Complete: .cache/wheelhouse/opencv_python-4.10.0.84-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=9ace140fc6d647fbe1c692bcb2abce768973491222c067c131d80957c595b71f
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 50331648/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 75497472/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 58720256/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 83886080/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 67108864/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 92274688/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 75497472/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 83886080/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 100663296/209460013 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 109051904/209460013 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 117440512/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 92274688/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 125829120/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 100663296/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 109051904/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 117440512/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 125829120/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 134217728/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 134217728/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 142606336/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 142606336/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 150994944/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 159383552/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 167772160/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 176160768/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 184549376/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 192937984/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 201326592/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 209715200/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 218103808/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 226492416/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 234881024/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 150994944/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 243269632/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 251658240/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 159383552/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 260046848/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 268435456/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 276824064/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 285212672/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 167772160/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 293601280/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 301989888/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 310378496/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 318767104/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 176160768/209460013 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 327155712/908270848 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 184549376/209460013 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 192682797/209460013 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 201071405/209460013 bytes
+triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl: 209460013/209460013 bytes
+Complete: .cache/wheelhouse/triton-3.1.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl sha256=6b0dd10a925263abbe9fa37dcde67a5e9b2383fc269fdf59f5657cac38c5d1d8
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 335544320/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 343932928/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 352321536/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 360710144/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 369098752/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 377487360/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 385875968/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 394264576/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 402653184/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 411041792/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 419430400/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 427819008/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 436207616/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 444596224/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 452984832/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 461373440/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 469762048/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 478150656/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 486539264/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 494927872/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 503316480/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 511705088/908270848 bytes
+torch-2.5.1+cu124-cp310-cp310-linux_x86_64.whl: 520093696/908270848 bytes

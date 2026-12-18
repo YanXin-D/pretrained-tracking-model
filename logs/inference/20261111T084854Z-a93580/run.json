@@ -1,0 +1,29 @@
+{
+  "run_id": "20261111T084854Z-a93580",
+  "status": "complete",
+  "samples": [
+    "2_lesion1"
+  ],
+  "models": [
+    "medsam2"
+  ],
+  "physical_gpu": 1,
+  "frame_cache": [
+    {
+      "sample": "2_lesion1",
+      "frames": 18,
+      "cache_reused": true,
+      "prepare_s": 0.0
+    }
+  ],
+  "model_sessions": [
+    {
+      "model": "medsam2",
+      "exit_code": 0,
+      "process_wall_s": 4.957677748054266,
+      "log": "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/logs/inference/20261111T084854Z-a93580/medsam2.log"
+    }
+  ],
+  "preflight_and_cache_s": 0.06215386837720871,
+  "total_wall_s": 5.0936861131340265
+}

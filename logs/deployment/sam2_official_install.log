@@ -1,0 +1,351 @@
+Using Python 3.10.12 environment at: .envs/sam2
+Resolved 1 package in 2.37s
+   Building sam-2 @ file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/sam2
+  × Failed to build `sam-2 @
+  │ file:///ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/sam2`
+  ├─▶ The build backend returned an error
+  ╰─▶ Call to `setuptools.build_meta.build_editable` failed (exit status: 1)
+
+      [stdout]
+      running editable_wheel
+      creating
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.cache/uv/builds-v0/.tmpseu0l0/.tmp-3cx8xx6_/SAM_2.egg-info
+      writing
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.cache/uv/builds-v0/.tmpseu0l0/.tmp-3cx8xx6_/SAM_2.egg-info/PKG-INFO
+      writing dependency_links to
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.cache/uv/builds-v0/.tmpseu0l0/.tmp-3cx8xx6_/SAM_2.egg-info/dependency_links.txt
+      writing requirements to
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.cache/uv/builds-v0/.tmpseu0l0/.tmp-3cx8xx6_/SAM_2.egg-info/requires.txt
+      writing top-level names to
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.cache/uv/builds-v0/.tmpseu0l0/.tmp-3cx8xx6_/SAM_2.egg-info/top_level.txt
+      writing manifest file
+      '/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.cache/uv/builds-v0/.tmpseu0l0/.tmp-3cx8xx6_/SAM_2.egg-info/SOURCES.txt'
+      reading manifest file
+      '/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.cache/uv/builds-v0/.tmpseu0l0/.tmp-3cx8xx6_/SAM_2.egg-info/SOURCES.txt'
+      reading manifest template 'MANIFEST.in'
+      adding license file 'LICENSE'
+      adding license file 'LICENSE_cctorch'
+      writing manifest file
+      '/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.cache/uv/builds-v0/.tmpseu0l0/.tmp-3cx8xx6_/SAM_2.egg-info/SOURCES.txt'
+      creating
+      '/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.cache/uv/builds-v0/.tmpseu0l0/.tmp-3cx8xx6_/SAM_2-1.0.dist-info'
+      creating
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.cache/uv/builds-v0/.tmpseu0l0/.tmp-3cx8xx6_/SAM_2-1.0.dist-info/WHEEL
+      running build_py
+      running build_ext
+      building 'sam2._C' extension
+      creating /tmp/tmp8jky5jv_.build-temp/sam2/csrc
+      [1/1]
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.tools/cuda-12.4/bin/nvcc
+      --generate-dependencies-with-compile --dependency-output
+      /tmp/tmp8jky5jv_.build-temp/sam2/csrc/connected_components.o.d
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/include
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/include/torch/csrc/api/include
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/include/TH
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/include/THC
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.tools/cuda-12.4/include
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/include
+      -I/usr/include/python3.10 -c -c
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/sam2/sam2/csrc/connected_components.cu
+      -o /tmp/tmp8jky5jv_.build-temp/sam2/csrc/connected_components.o
+      -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__
+      -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__
+      --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"''
+      -DCUDA_HAS_FP16=1 -D__CUDA_NO_HALF_OPERATORS__
+      -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__
+      -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"'
+      '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"'
+      -DTORCH_EXTENSION_NAME=_C -D_GLIBCXX_USE_CXX11_ABI=0
+      -gencode=arch=compute_89,code=sm_89 -std=c++17
+      FAILED: /tmp/tmp8jky5jv_.build-temp/sam2/csrc/connected_components.o
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.tools/cuda-12.4/bin/nvcc
+      --generate-dependencies-with-compile --dependency-output
+      /tmp/tmp8jky5jv_.build-temp/sam2/csrc/connected_components.o.d
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/include
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/include/torch/csrc/api/include
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/include/TH
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/include/THC
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.tools/cuda-12.4/include
+      -I/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/include
+      -I/usr/include/python3.10 -c -c
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/sam2/sam2/csrc/connected_components.cu
+      -o /tmp/tmp8jky5jv_.build-temp/sam2/csrc/connected_components.o
+      -D__CUDA_NO_HALF_OPERATORS__ -D__CUDA_NO_HALF_CONVERSIONS__
+      -D__CUDA_NO_BFLOAT16_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__
+      --expt-relaxed-constexpr --compiler-options ''"'"'-fPIC'"'"''
+      -DCUDA_HAS_FP16=1 -D__CUDA_NO_HALF_OPERATORS__
+      -D__CUDA_NO_HALF_CONVERSIONS__ -D__CUDA_NO_HALF2_OPERATORS__
+      -DTORCH_API_INCLUDE_EXTENSION_H '-DPYBIND11_COMPILER_TYPE="_gcc"'
+      '-DPYBIND11_STDLIB="_libstdcpp"' '-DPYBIND11_BUILD_ABI="_cxxabi1011"'
+      -DTORCH_EXTENSION_NAME=_C -D_GLIBCXX_USE_CXX11_ABI=0
+      -gencode=arch=compute_89,code=sm_89 -std=c++17
+      In file included from
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/include/ATen/cuda/CUDAContext.h:3,
+                       from
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/third_party/sam2/sam2/csrc/connected_components.cu:9:
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/include/ATen/cuda/CUDAContextLight.h:7:10:
+      fatal error: cusparse.h: No such file or directory
+          7 | #include <cusparse.h>
+            |          ^~~~~~~~~~~~
+      compilation terminated.
+      ninja: build stopped: subcommand failed.
+
+      [stderr]
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/utils/cpp_extension.py:426:
+      UserWarning: There are no x86_64-linux-gnu-g++ version bounds defined
+      for CUDA version 12.4
+        warnings.warn(f'There are no {compiler_name} version bounds defined
+      for CUDA version {cuda_str_version}')
+      Emitting ninja build file /tmp/tmp8jky5jv_.build-temp/build.ninja...
+      Compiling objects...
+      Using envvar MAX_JOBS (4) as the number of workers...
+      Traceback (most recent call last):
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/utils/cpp_extension.py",
+      line 2104, in _run_ninja_build
+          subprocess.run(
+        File "/usr/lib/python3.10/subprocess.py", line 526, in run
+          raise CalledProcessError(retcode, process.args,
+      subprocess.CalledProcessError: Command '['ninja', '-v', '-j', '4']'
+      returned non-zero exit status 1.
+
+      The above exception was the direct cause of the following exception:
+
+      Traceback (most recent call last):
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/editable_wheel.py",
+      line 139, in run
+          self._create_wheel_file(bdist_wheel)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/editable_wheel.py",
+      line 340, in _create_wheel_file
+          files, mapping = self._run_build_commands(dist_name, unpacked, lib,
+      tmp)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/editable_wheel.py",
+      line 263, in _run_build_commands
+          self._run_build_subcommands()
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/editable_wheel.py",
+      line 290, in _run_build_subcommands
+          self.run_command(name)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/cmd.py",
+      line 316, in run_command
+          self.distribution.run_command(command)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/dist.py",
+      line 995, in run_command
+          super().run_command(command)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/dist.py",
+      line 973, in run_command
+          cmd_obj.run()
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/build_ext.py",
+      line 99, in run
+          _build_ext.run(self)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py",
+      line 359, in run
+          self.build_extensions()
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/utils/cpp_extension.py",
+      line 868, in build_extensions
+          build_ext.build_extensions(self)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py",
+      line 476, in build_extensions
+          self._build_extensions_serial()
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py",
+      line 502, in _build_extensions_serial
+          self.build_extension(ext)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/build_ext.py",
+      line 264, in build_extension
+          _build_ext.build_extension(self, ext)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py",
+      line 557, in build_extension
+          objects = self.compiler.compile(
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/utils/cpp_extension.py",
+      line 681, in unix_wrap_ninja_compile
+          _write_ninja_file_and_compile_objects(
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/utils/cpp_extension.py",
+      line 1784, in _write_ninja_file_and_compile_objects
+          _run_ninja_build(
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/utils/cpp_extension.py",
+      line 2120, in _run_ninja_build
+          raise RuntimeError(message) from e
+      RuntimeError: Error compiling objects for extension
+      /ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/dist.py:973:
+      _DebuggingTips: Problem in editable installation.
+      !!
+
+      
+      ********************************************************************************
+              An error happened while installing `SAM-2` in editable mode.
+
+              The following steps are recommended to help debug this problem:
+
+              - Try to install the project normally, without using the
+      editable mode.
+                Does the error still persist?
+                (If it does, try fixing the problem before attempting the
+      editable mode).
+              - If you are using binary extensions, make sure you have all
+      OS-level
+                dependencies installed (e.g. compilers, toolchains, binary
+      libraries, ...).
+              - Try the latest version of setuptools (maybe the error was
+      already fixed).
+              - If you (or your project dependencies) are using any setuptools
+      extension
+                or customization, make sure they support the editable mode.
+
+              After following the steps above, if the problem still persists
+      and
+              you think this is related to how setuptools handles editable
+      installations,
+              please submit a reproducible example
+              (see https://stackoverflow.com/help/minimal-reproducible-example)
+      to:
+
+                  https://github.com/pypa/setuptools/issues
+
+              See
+      https://setuptools.pypa.io/en/latest/userguide/development_mode.html
+      for details.
+      
+      ********************************************************************************
+
+      !!
+        cmd_obj.run()
+      Traceback (most recent call last):
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/utils/cpp_extension.py",
+      line 2104, in _run_ninja_build
+          subprocess.run(
+        File "/usr/lib/python3.10/subprocess.py", line 526, in run
+          raise CalledProcessError(retcode, process.args,
+      subprocess.CalledProcessError: Command '['ninja', '-v', '-j', '4']'
+      returned non-zero exit status 1.
+
+      The above exception was the direct cause of the following exception:
+
+      Traceback (most recent call last):
+        File "<string>", line 11, in <module>
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/build_meta.py",
+      line 476, in build_editable
+          return self._build_with_temp_dir(
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/build_meta.py",
+      line 407, in _build_with_temp_dir
+          self.run_setup()
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/build_meta.py",
+      line 320, in run_setup
+          exec(code, locals())
+        File "<string>", line 157, in <module>
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/__init__.py",
+      line 117, in setup
+          return distutils.core.setup(**attrs)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/core.py",
+      line 183, in setup
+          return run_commands(dist)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/core.py",
+      line 199, in run_commands
+          dist.run_commands()
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/dist.py",
+      line 954, in run_commands
+          self.run_command(cmd)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/dist.py",
+      line 995, in run_command
+          super().run_command(command)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/dist.py",
+      line 973, in run_command
+          cmd_obj.run()
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/editable_wheel.py",
+      line 139, in run
+          self._create_wheel_file(bdist_wheel)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/editable_wheel.py",
+      line 340, in _create_wheel_file
+          files, mapping = self._run_build_commands(dist_name, unpacked, lib,
+      tmp)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/editable_wheel.py",
+      line 263, in _run_build_commands
+          self._run_build_subcommands()
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/editable_wheel.py",
+      line 290, in _run_build_subcommands
+          self.run_command(name)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/cmd.py",
+      line 316, in run_command
+          self.distribution.run_command(command)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/dist.py",
+      line 995, in run_command
+          super().run_command(command)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/dist.py",
+      line 973, in run_command
+          cmd_obj.run()
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/build_ext.py",
+      line 99, in run
+          _build_ext.run(self)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py",
+      line 359, in run
+          self.build_extensions()
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/utils/cpp_extension.py",
+      line 868, in build_extensions
+          build_ext.build_extensions(self)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py",
+      line 476, in build_extensions
+          self._build_extensions_serial()
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py",
+      line 502, in _build_extensions_serial
+          self.build_extension(ext)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/command/build_ext.py",
+      line 264, in build_extension
+          _build_ext.build_extension(self, ext)
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/setuptools/_distutils/command/build_ext.py",
+      line 557, in build_extension
+          objects = self.compiler.compile(
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/utils/cpp_extension.py",
+      line 681, in unix_wrap_ninja_compile
+          _write_ninja_file_and_compile_objects(
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/utils/cpp_extension.py",
+      line 1784, in _write_ninja_file_and_compile_objects
+          _run_ninja_build(
+        File
+      "/ssd/dyx/baseline-test-lesion/liver_us_tracking_benchmark/.envs/sam2/lib/python3.10/site-packages/torch/utils/cpp_extension.py",
+      line 2120, in _run_ninja_build
+          raise RuntimeError(message) from e
+      RuntimeError: Error compiling objects for extension
+
+      hint: This usually indicates a problem with the package or the build
+      environment.
